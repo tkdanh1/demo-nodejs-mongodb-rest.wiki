@@ -107,7 +107,8 @@ https://moneyxiaolin.herokuapp.com/users/signUp
 {
     "data": {
     	"username": "ahihi01",
-        "fullName": "Tien Nguyen",
+    	"fullName": "Ahihi",
+    	"email": "vantientu17030@gmail.com", // this field can be empty
         "passwordHash": "12345678"
     }
 }
