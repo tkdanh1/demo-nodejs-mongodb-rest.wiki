@@ -67,6 +67,7 @@ Money-Xiaolin-Auth:  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9....."
 ```
 
 - Response:
+```json
 {
     "user": {
         "_id": "5e6e2577b51d5900043b05d3",
