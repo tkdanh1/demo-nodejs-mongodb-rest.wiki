@@ -77,4 +77,56 @@ https://moneyxiaolin.herokuapp.com/users/gg/verify_token
 
 // user "token": ""  this is access token and store at client devices
 ```
+# 3. Sign up with username password
+REGEX:
+var usernameRegex = /^[a-zA-Z0-9]+$/
+var passwordRegex = /^[a-zA-Z0-9]*\S{6,}$/
+va fullNameRegex = /^[a-zA-Z0-9]+$/
+
+*NOTE: Validation:
+1. username: must be >= 6 characters
+2. password: must be  >= 6 characters
+3. fullName: must be  >=2 characters
+
+- Path: 
+https://moneyxiaolin.herokuapp.com/users/signUp
+- Method: POST
+
+- Header: 
+  Content-type: application/json
+
+- Body: type json 
+```json
+{
+    "data": {
+    	"username": "ahihi01",
+        "fullName": "Tien Nguyen",
+        "passwordHash": "12345678"
+    }
+}
+```
+
+- Reponse:
+```json
+{
+    "status": "ok",
+    "newUser": {
+        "_id": "5e6e29d7b205fa1ae46f09f0",
+        "username": "ahihi01",
+        "fullName": "Tien",
+        "passwordHash": "$2a$08$SmhBtll4Y37bByaKc3Js4uq.3p1PNN.eRqT38sDmlVQe7rve1r9H6",
+        "type": "NORMAL",
+        "tokens": [
+            {
+                "_id": "5e6e29d8b205fa1ae46f09f1",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
+            }
+        ],
+        "created_at": "2020-03-15T13:12:55.990Z",
+        "updated_at": "2020-03-15T13:12:56.026Z",
+        "__v": 1
+    },
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
+}
+```
 
