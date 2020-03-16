@@ -82,14 +82,18 @@ https://moneyxiaolin.herokuapp.com/users/gg/verify_token
 ```
 # 3. Sign up with username password
 REGEX:
+```java
 var usernameRegex = /^[a-zA-Z0-9]+$/
 var passwordRegex = /^[a-zA-Z0-9]*\S{6,}$/
 va fullNameRegex = /^[a-zA-Z0-9]+$/
+```
 
 *NOTE: Validation:
+```
 1. username: must be >= 6 characters
 2. password: must be  >= 6 characters
 3. fullName: must be  >=2 characters
+```
 
 - Path: 
 https://moneyxiaolin.herokuapp.com/users/signUp
