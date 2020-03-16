@@ -33,7 +33,9 @@ https://moneyxiaolin.herokuapp.com/users/fb/verify_token
       "__v":1
    },
    "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9....."
-}```
+}
+```
+
 
 // user "token": ""  this is access token and store at client devices
 
@@ -71,7 +73,8 @@ https://moneyxiaolin.herokuapp.com/users/gg/verify_token
         "__v": 1
     },
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVlNmUyNTc3YjUxZDU5MDAwNDNiMDVkMyIsImdvb2dsZUlkIjoiMTAyODA2MTUzNTUxMTczOTkxMDk4IiwiaWF0IjoxNTg0Mjc2ODU2fQ._qsshru1DUM4w9MKohTde54tTJmJX_KvqP8Hw9YUTDQ"
-}```
-// user "token": ""  this is access token and store at client devices
+}
 
+// user "token": ""  this is access token and store at client devices
+```
 
