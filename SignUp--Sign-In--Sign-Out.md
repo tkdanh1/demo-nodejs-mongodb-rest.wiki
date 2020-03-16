@@ -133,3 +133,43 @@ https://moneyxiaolin.herokuapp.com/users/signUp
 }
 ```
 
+# 4. Sign In with username password
+- Path: 
+https://moneyxiaolin.herokuapp.com/users/signIn
+- Method : POST
+- Header: 
+  Content-type: application/json
+
+- Body: type json 
+```json
+{
+    "data": {
+    	"username": "ahihi01",       
+        "passwordHash": "12345678"
+    }
+}
+```
+
+- Reponse:
+```json
+{
+    "status": "ok",
+    "newUser": {
+        "_id": "5e6e29d7b205fa1ae46f09f0",
+        "username": "ahihi01",
+        "fullName": "Tien",
+        "passwordHash": "$2a$08$SmhBtll4Y37bByaKc3Js4uq.3p1PNN.eRqT38sDmlVQe7rve1r9H6",
+        "type": "NORMAL",
+        "tokens": [
+            {
+                "_id": "5e6e29d8b205fa1ae46f09f1",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
+            }
+        ],
+        "created_at": "2020-03-15T13:12:55.990Z",
+        "updated_at": "2020-03-15T13:12:56.026Z",
+        "__v": 1
+    },
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
+}
+```
