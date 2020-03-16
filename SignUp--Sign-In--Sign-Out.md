@@ -39,7 +39,7 @@ https://moneyxiaolin.herokuapp.com/users/fb/verify_token
 ```
 
 
-// user "token": ""  this is access token and store at client devices
+**// user "token": ""  this is access token and store at client devices**
 
 # 2. Login with Google account
 - Path: 
