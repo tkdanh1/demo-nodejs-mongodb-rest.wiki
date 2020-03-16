@@ -7,7 +7,9 @@ https://moneyxiaolin.herokuapp.com/users/fb/verify_token
 
 - Body: type json
 
+```json
 { "accessToken": "facebook token here" }
+```
 
 - Response:
 ```json
@@ -47,8 +49,9 @@ https://moneyxiaolin.herokuapp.com/users/gg/verify_token
   Content-type: application/json
 
 - Body: type json // this token is id_token from google service
-
+```json
 { accessToken: "id_token from google here" }
+```
 
 - Response:
 ```json
@@ -65,14 +68,14 @@ https://moneyxiaolin.herokuapp.com/users/gg/verify_token
         "tokens": [
             {
                 "_id": "5e6e2578b51d5900043b05d4",
-                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVlNmUyNTc3YjUxZDU5MDAwNDNiMDVkMyIsImdvb2dsZUlkIjoiMTAyODA2MTUzNTUxMTczOTkxMDk4IiwiaWF0IjoxNTg0Mjc2ODU2fQ._qsshru1DUM4w9MKohTde54tTJmJX_KvqP8Hw9YUTDQ"
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
             }
         ],
         "created_at": "2020-03-15T12:54:15.796Z",
         "updated_at": "2020-03-15T12:54:16.033Z",
         "__v": 1
     },
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVlNmUyNTc3YjUxZDU5MDAwNDNiMDVkMyIsImdvb2dsZUlkIjoiMTAyODA2MTUzNTUxMTczOTkxMDk4IiwiaWF0IjoxNTg0Mjc2ODU2fQ._qsshru1DUM4w9MKohTde54tTJmJX_KvqP8Hw9YUTDQ"
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
 }
 
 // user "token": ""  this is access token and store at client devices
@@ -110,7 +113,7 @@ https://moneyxiaolin.herokuapp.com/users/signUp
 ```json
 {
     "status": "ok",
-    "newUser": {
+    "user": {
         "_id": "5e6e29d7b205fa1ae46f09f0",
         "username": "ahihi01",
         "fullName": "Tien",
