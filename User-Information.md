@@ -4,8 +4,10 @@
 https://moneyxiaolin.herokuapp.com/users/update
 - Method: **PUT**
 - Header: 
+```
   Content-type: application/json
  Money-Xiaolin-Auth: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+```
 - Body: type json 
 ```json
 {
@@ -59,8 +61,10 @@ https://moneyxiaolin.herokuapp.com/users/update
 https://moneyxiaolin.herokuapp.com/users/me
 - Method : **GET**
 - Header: 
+```
   Content-type: application/json
 Money-Xiaolin-Auth:  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9....."
+```
 
 - Response:
 {
