@@ -50,7 +50,7 @@ https://moneyxiaolin.herokuapp.com/users/gg/verify_token
 
 - Body: type json // this token is id_token from google service
 ```json
-{ accessToken: "id_token from google here" }
+{ "accessToken" : "id_token from google here" }
 ```
 
 - Response:
