@@ -7,15 +7,13 @@ https://moneyxiaolin.herokuapp.com/notes/add
 + **Money-Xiaolin-Auth: token_here....**
 
 - Body: type json
-
++ members: this is list of ids member in Note
 ```json
 {
 	"data" : {
 		"name": "Anh em cay me",
 		"description": "text cc",
-		"members": [
-				"5e71f1c5ac866115f4544217", "5e6b45818be76e28651e7e6f"
-			]
+		"members": ["5e71f1c5ac866115f4544217", "5e6b45818be76e28651e7e6f"]
 	}
 }
 ```
