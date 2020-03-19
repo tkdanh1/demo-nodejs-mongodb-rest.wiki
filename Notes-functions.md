@@ -142,16 +142,16 @@ https://moneyxiaolin.herokuapp.com/notes/update
             "5e71f1c5ac866115f4544217",
             "5e6b45818be76e28651e7e6f"
         ],
-        "_id": "5e71f1d6ac866115f4544219",
-        "name": "Anh em cay me",
-        "description": "text cc",
-        "createdBy": "5e6b3e6383564121e7d8804b",
-        "admin": "5e6b3e6383564121e7d8804b",
-        "status": "OPENING",
         "totalAmount": 0,
         "remainAmount": 0,
-        "created_at": "2020-03-18T10:03:02.584Z",
-        "updated_at": "2020-03-18T10:03:02.584Z",
+        "_id": "5e71e357fd95f9026ff48a35",
+        "name": "Anh em cay chuoi update",
+        "description": "update text cc",
+        "createdBy": "5e6b3e6383564121e7d8804b",
+        "admin": "5e6b3e6383564121e7d8804b",
+        "status": "LOCKED",
+        "created_at": "2020-03-18T09:01:11.868Z",
+        "updated_at": "2020-03-19T04:41:46.095Z",
         "__v": 0
     }
 }
