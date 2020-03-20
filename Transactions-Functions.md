@@ -1,5 +1,9 @@
 # 1. Add transaction
 ## 1.1. Transaction OUT
+
+### 1.1.1. If payer is IN payment
+* they have to pay an amount, and will receive the cash back
+
 - Path: 
 https://moneyxiaolin.herokuapp.com/trans/add
 - Method : **POST**
@@ -18,14 +22,16 @@ https://moneyxiaolin.herokuapp.com/trans/add
 		"type": "OUT",
 		"title": "Matxa lanh manh",
 		"description": "mat xa tai 285 CMT8",
-		"value": 1200000,
+		"value": 1400000,
 		"payer": "5e6b3e6383564121e7d8804b",
 		"payments": [
 				{
-					"user": "5e6b45818be76e28651e7e6f"
+					"user": "5e6b3e6383564121e7d8804b",
+					"payment": 700000
 				},
 				{
-					"user": "5e6b4618746f5d28e8823253"
+					"user": "5e6b4618746f5d28e8823253",
+					"payment": 700000
 				}
 				
 			]
@@ -38,10 +44,10 @@ https://moneyxiaolin.herokuapp.com/trans/add
 ```json
 {
     "trans": {
-        "value": 1200000,
+        "value": 1400000,
         "status": "CREATED",
         "deleted": false,
-        "_id": "5e746613e6089e60e3c1293d",
+        "_id": "5e74909348201d1fd1064332",
         "note": "5e71e0507c4f327eb7f899cf",
         "type": "OUT",
         "title": "Matxa lanh manh",
@@ -49,26 +55,30 @@ https://moneyxiaolin.herokuapp.com/trans/add
         "payer": "5e6b3e6383564121e7d8804b",
         "payments": [
             {
-                "payment": 0,
-                "remain": 0,
-                "_id": "5e746613e6089e60e3c1293e",
-                "user": "5e6b45818be76e28651e7e6f"
+                "payment": 700000,
+                "remain": 700000,
+                "_id": "5e74909348201d1fd1064333",
+                "user": "5e6b3e6383564121e7d8804b",
+                "type": "CASHBACK"
             },
             {
-                "payment": 0,
-                "remain": 0,
-                "_id": "5e746613e6089e60e3c1293f",
-                "user": "5e6b4618746f5d28e8823253"
+                "payment": 700000,
+                "remain": -700000,
+                "_id": "5e74909348201d1fd1064334",
+                "user": "5e6b4618746f5d28e8823253",
+                "type": "DEBT"
             }
         ],
         "createdBy": "5e6b3e6383564121e7d8804b",
-        "updatedBy": "5e6b3e6383564121e7d8804b",
-        "created_at": "2020-03-20T06:43:31.688Z",
-        "updated_at": "2020-03-20T06:43:31.688Z",
+        "created_at": "2020-03-20T09:44:51.107Z",
+        "updated_at": "2020-03-20T09:44:51.107Z",
         "__v": 0
     }
 }
 ```
+
+### 1.1.2. If payer is NOT IN payments
+* they do not pay anything, so they will receive 100% amount what they paid for others.
 
 ## 1.2. Transaction IN
 
