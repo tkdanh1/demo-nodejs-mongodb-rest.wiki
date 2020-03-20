@@ -43,7 +43,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
 ```
 # 2. Get Notes by user
 - Path: 
-https://moneyxiaolin.herokuapp.com/notes/me
+https://moneyxiaolin.herokuapp.com/notes/user/me
 - Method : **GET**
 - Header: 
 + **Content-type: application/json**
