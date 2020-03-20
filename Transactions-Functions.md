@@ -82,9 +82,109 @@ https://moneyxiaolin.herokuapp.com/trans/add
 
 ## 1.2. Transaction IN
 
-# 2. Update transactions
-- Path: 
-https://moneyxiaolin.herokuapp.com/trans/update
+# 2. Get transaction
+## 2.1. By transaction ID
+- Path: https://moneyxiaolin.herokuapp.com/trans/id/5e74ea590d65a105f44d6981
+- Method : **GET**
+- Header: 
+* 1.  Content-type: application/json
+* 1.  Money-Xiaolin-Auth: token_here..
+- Data response
+```json
+{
+    "trans": {
+        "value": 1500000,
+        "status": "CREATED",
+        "deleted": false,
+        "_id": "5e74ea590d65a105f44d6981",
+        "note": "5e72503621a2400e94564d1e",
+        "type": "OUT",
+        "title": "Matxa Yoni",
+        "description": "mat xa tai 1285 CMT8",
+        "payer": "5e72503621a2400e94564d1e",
+        "payments": [
+            {
+                "payment": 750000,
+                "remain": -750000,
+                "_id": "5e74ee32c63f82362c88d679",
+                "user": "5e6f25bdc7f09f00040e8558",
+                "type": "DEBT"
+            },
+            {
+                "payment": 750000,
+                "remain": -750000,
+                "_id": "5e74ee32c63f82362c88d67a",
+                "user": "5e6fa5b588dd5e1294062e8a",
+                "type": "DEBT"
+            },
+            {
+                "payment": 0,
+                "remain": 1500000,
+                "_id": "5e74ee32c63f82362c88d67b",
+                "user": "5e72503621a2400e94564d1e",
+                "type": "CASHBACK"
+            }
+        ],
+        "createdBy": "5e6fa5b588dd5e1294062e8a",
+        "created_at": "2020-03-20T16:07:53.813Z",
+        "updated_at": "2020-03-20T16:24:18.029Z",
+        "__v": 0
+    }
+}
+```
+## 2.2. By Notes ID
+- Path: https://moneyxiaolin.herokuapp.com/trans/note/5e72503621a2400e94564d1e
+- Method : **GET**
+- Header: 
+* 1.  Content-type: application/json
+* 1.  Money-Xiaolin-Auth: token_here..
+- Data response
+```json
+{
+    "trans": [
+        {
+            "value": 1500000,
+            "status": "CREATED",
+            "deleted": false,
+            "_id": "5e74ea590d65a105f44d6981",
+            "note": "5e72503621a2400e94564d1e",
+            "type": "OUT",
+            "title": "Matxa Yoni",
+            "description": "mat xa tai 1285 CMT8",
+            "payer": "5e72503621a2400e94564d1e",
+            "payments": [
+                {
+                    "payment": 750000,
+                    "remain": -750000,
+                    "_id": "5e74ee32c63f82362c88d679",
+                    "user": "5e6f25bdc7f09f00040e8558",
+                    "type": "DEBT"
+                },
+                {
+                    "payment": 750000,
+                    "remain": -750000,
+                    "_id": "5e74ee32c63f82362c88d67a",
+                    "user": "5e6fa5b588dd5e1294062e8a",
+                    "type": "DEBT"
+                },
+                {
+                    "payment": 0,
+                    "remain": 1500000,
+                    "_id": "5e74ee32c63f82362c88d67b",
+                    "user": "5e72503621a2400e94564d1e",
+                    "type": "CASHBACK"
+                }
+            ],
+            "createdBy": "5e6fa5b588dd5e1294062e8a",
+            "created_at": "2020-03-20T16:07:53.813Z",
+            "updated_at": "2020-03-20T16:24:18.029Z",
+            "__v": 0
+        }
+    ]
+}
+```
+# 3. Update transactions
+- Path: https://moneyxiaolin.herokuapp.com/trans/update
 - Method : **PUT**
 - Header: 
 * 1.  Content-type: application/json
