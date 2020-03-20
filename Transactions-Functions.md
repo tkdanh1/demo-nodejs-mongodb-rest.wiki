@@ -56,13 +56,14 @@ https://moneyxiaolin.herokuapp.com/trans/add
         "payer": "5e6b3e6383564121e7d8804b",
         "payments": [
             {
+
                 "user": [
                     "5e6b3e6383564121e7d8804b"
                 ],
                 "payment": 400000,
                 "remain": 800000,
                 "_id": "5e743d90b0275d3c8edc5375",
-                "type": "CASHBACK"
+                "type": "CASHBACK" // this is payer, so they have cash back
             },
             {
                 "user": [
