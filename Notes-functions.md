@@ -41,9 +41,13 @@ https://moneyxiaolin.herokuapp.com/notes/add
     }
 }
 ```
-# 2. Get Notes by user
-- Path: 
-https://moneyxiaolin.herokuapp.com/notes/me
+# 2. Get Notes
+
+## 2.1. By user logging in
+- Path: https://moneyxiaolin.herokuapp.com/notes/me
+
+## 2.2. By ID note
+- Path: https://moneyxiaolin.herokuapp.com/notes/id/5e72503621a2400e94564d1e
 - Method : **GET**
 - Header: 
 + **Content-type: application/json**
