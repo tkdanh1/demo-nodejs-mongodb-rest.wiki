@@ -1,4 +1,5 @@
 # 1. Add transaction
+## 1.1. Transaction OUT
 - Path: 
 https://moneyxiaolin.herokuapp.com/trans/add
 - Method : **POST**
@@ -16,14 +17,20 @@ https://moneyxiaolin.herokuapp.com/trans/add
 		"type": "OUT",
 		"title": "Matxa yoni",
 		"description": "mat xa tai 285 CMT8",
-		"value": 800000,
-		"equal": true,
+		"value": 1200000,
+		"payer": "5e6b3e6383564121e7d8804b",
 		"payments": [
 				{
-					"user": "5e6b45818be76e28651e7e6f"
+					"user": "5e6b3e6383564121e7d8804b",
+					"payment": 400000
 				},
 				{
-					"user": "5e6b3e6383564121e7d8804b"
+					"user": "5e6b45818be76e28651e7e6f",
+					"payment": 400000
+				},
+				{
+					"user": "5e6b4618746f5d28e8823253",
+					"payment": 400000
 				}
 				
 			]
@@ -36,38 +43,51 @@ https://moneyxiaolin.herokuapp.com/trans/add
 ```json
 {
     "trans": {
-        "value": 800000,
-        "equal": true,
+        "value": 1200000,
         "status": "ACTIVE",
         "deleted": false,
-        "_id": "5e7341c370101727173b2e0e",
+        "_id": "5e743d90b0275d3c8edc5374",
         "note": "5e71e0507c4f327eb7f899cf",
         "type": "OUT",
         "title": "Matxa yoni",
         "description": "mat xa tai 285 CMT8",
+        "payer": "5e6b3e6383564121e7d8804b",
         "payments": [
-            {
-                "user": [
-                    "5e6b45818be76e28651e7e6f"
-                ],
-                "value": 400000,
-                "_id": "5e7341c370101727173b2e0f",
-                "type": "DEBT"
-            },
             {
                 "user": [
                     "5e6b3e6383564121e7d8804b"
                 ],
-                "value": 400000,
-                "_id": "5e7341c370101727173b2e10",
+                "payment": 400000,
+                "remain": 800000,
+                "_id": "5e743d90b0275d3c8edc5375",
                 "type": "CASHBACK"
+            },
+            {
+                "user": [
+                    "5e6b45818be76e28651e7e6f"
+                ],
+                "payment": 400000,
+                "remain": -400000,
+                "_id": "5e743d90b0275d3c8edc5376",
+                "type": "DEBT"
+            },
+            {
+                "user": [
+                    "5e6b4618746f5d28e8823253"
+                ],
+                "payment": 400000,
+                "remain": -400000,
+                "_id": "5e743d90b0275d3c8edc5377",
+                "type": "DEBT"
             }
         ],
         "createdBy": "5e6b3e6383564121e7d8804b",
-        "created_at": "2020-03-19T09:56:19.533Z",
-        "updated_at": "2020-03-19T09:56:19.533Z",
+        "created_at": "2020-03-20T03:50:40.305Z",
+        "updated_at": "2020-03-20T03:50:40.305Z",
         "__v": 0
     }
 }
 ```
+
+## 1.2. Transaction IN
 # 2. Update transactions
