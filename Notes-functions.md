@@ -256,9 +256,6 @@ id : note_id
 {
     "note": {
         "transactions": [
-            "5e75b2bac8f9f6358846092e",
-            "5e75b2ecc8f9f63588460933",
-            "5e75b325c8f9f63588460937",
             "5e75b451c8f9f6358846093b",
             "5e75b472c8f9f6358846093f",
             "5e75b496c8f9f63588460943"
@@ -293,11 +290,11 @@ id : note_id
         "admin": "5e6e2577b51d5900043b05d3",
         "createdBy": "5e6e2577b51d5900043b05d3",
         "created_at": "2020-03-21T06:20:19.890Z",
-        "updated_at": "2020-03-21T06:30:46.151Z",
+        "updated_at": "2020-03-21T08:27:23.932Z",
         "__v": 6
     }
 }
 ```
-* with each member:
+**with each member:**
 - totalPayment: total payment in all transactions
 - totalRemain: total remain amount: If it is negative, member have to pay more. If it is possitive, member will receive amount from others members who has negative amount.
