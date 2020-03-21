@@ -177,8 +177,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
 }
 ```
 # 3. Update Note
-- Path: 
-https://moneyxiaolin.herokuapp.com/notes/update
+- Path: https://moneyxiaolin.herokuapp.com/notes/update
 - Method : **PUT**
 - Header: 
 + **Content-type: application/json**
@@ -238,3 +237,66 @@ https://moneyxiaolin.herokuapp.com/notes/update
 }
 ```
 # 4. Finish Note
+
+- Path: https://moneyxiaolin.herokuapp.com/notes/complete
+- Method : **PUT**
+- Header: 
++ **Content-type: application/json**
++ **Money-Xiaolin-Auth: token_here....**
+
+- Body: type json
+```json
+{
+	"id": "5e75b223c8f9f63588460923"
+}
+```
+- Data response
+```json
+{
+    "note": {
+        "transactions": [
+            "5e75b2bac8f9f6358846092e",
+            "5e75b2ecc8f9f63588460933",
+            "5e75b325c8f9f63588460937",
+            "5e75b451c8f9f6358846093b",
+            "5e75b472c8f9f6358846093f",
+            "5e75b496c8f9f63588460943"
+        ],
+        "status": "COMPLETED",
+        "totalCashIn": 0,
+        "totalCashOut": 10700000,
+        "remainAmount": 0,
+        "_id": "5e75b223c8f9f63588460923",
+        "name": "Anh em cay chuoi update",
+        "description": "update text cc",
+        "members": [
+            {
+                "_id": "5e75b246c8f9f63588460928",
+                "user": "5e6e2577b51d5900043b05d3",
+                "totalPayment": 1500000,
+                "totalRemain": 4000000
+            },
+            {
+                "_id": "5e75b246c8f9f63588460929",
+                "user": "5e6e63d5b0cf180004c05d32",
+                "totalPayment": 1900000,
+                "totalRemain": -1900000
+            },
+            {
+                "_id": "5e75b246c8f9f6358846092a",
+                "user": "5e6f25bdc7f09f00040e8558",
+                "totalPayment": 2100000,
+                "totalRemain": -2100000
+            }
+        ],
+        "admin": "5e6e2577b51d5900043b05d3",
+        "createdBy": "5e6e2577b51d5900043b05d3",
+        "created_at": "2020-03-21T06:20:19.890Z",
+        "updated_at": "2020-03-21T06:30:46.151Z",
+        "__v": 6
+    }
+}
+```
+* with each member:
+- totalPayment: total payment in all transactions
+- totalRemain: total remain amount: If it is negative, member have to pay more. If it is possitive, member will receive amount from others members who has negative amount.
