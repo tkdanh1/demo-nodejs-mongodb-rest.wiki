@@ -195,20 +195,21 @@ https://moneyxiaolin.herokuapp.com/trans/add
 {
 	
 	"data" : {
-		"_id": "5e746613e6089e60e3c1293d",
-		"title": "Matxa lanh manh",
-		"description": "mat xa tai 285 CMT8",
+		"_id": "5e75b496c8f9f63588460943",
+		"type": "OUT",
+		"title": "Matxa yoni",
+		"description": "team building 2nd",
 		"value": 1500000,
-		"payer": "5e6b3e6383564121e7d8804b",
+		"payer": "5e6e2577b51d5900043b05d3",
 		"payments": [
+				
 				{
-					"user": "5e6b45818be76e28651e7e6f"
+					"user": "5e6e63d5b0cf180004c05d32",
+					"payment": 700000
 				},
 				{
-					"user": "5e6b4618746f5d28e8823253"
-				},
-				{
-					"user": "5e71f1c5ac866115f4544217"
+					"user": "5e6f25bdc7f09f00040e8558",
+					"payment": 800000
 				}
 				
 			]
@@ -224,36 +225,38 @@ Data response
         "value": 1500000,
         "status": "CREATED",
         "deleted": false,
-        "_id": "5e746613e6089e60e3c1293d",
-        "note": "5e71e0507c4f327eb7f899cf",
+        "_id": "5e75b496c8f9f63588460943",
+        "note": "5e75b223c8f9f63588460923",
         "type": "OUT",
-        "title": "Matxa lanh manh",
-        "description": "mat xa tai 285 CMT8",
-        "payer": "5e6b3e6383564121e7d8804b",
+        "title": "Matxa yoni",
+        "description": "team building 2nd",
+        "payer": "5e6e2577b51d5900043b05d3",
         "payments": [
             {
-                "payment": 0,
-                "remain": 0,
-                "_id": "5e74664ce6089e60e3c12940",
-                "user": "5e6b45818be76e28651e7e6f"
+                "payment": 700000,
+                "remain": -700000,
+                "_id": "5e75b496c8f9f63588460944",
+                "user": "5e6e63d5b0cf180004c05d32",
+                "type": "DEBT"
+            },
+            {
+                "payment": 800000,
+                "remain": -800000,
+                "_id": "5e75b496c8f9f63588460945",
+                "user": "5e6f25bdc7f09f00040e8558",
+                "type": "DEBT"
             },
             {
                 "payment": 0,
-                "remain": 0,
-                "_id": "5e74664ce6089e60e3c12941",
-                "user": "5e6b4618746f5d28e8823253"
-            },
-            {
-                "payment": 0,
-                "remain": 0,
-                "_id": "5e74664ce6089e60e3c12942",
-                "user": "5e71f1c5ac866115f4544217"
+                "remain": 1500000,
+                "_id": "5e75b496c8f9f63588460946",
+                "user": "5e6e2577b51d5900043b05d3",
+                "type": "CASHBACK"
             }
         ],
-        "createdBy": "5e6b3e6383564121e7d8804b",
-        "updatedBy": "5e6b3e6383564121e7d8804b",
-        "created_at": "2020-03-20T06:43:31.688Z",
-        "updated_at": "2020-03-20T06:44:28.403Z",
+        "createdBy": "5e6e2577b51d5900043b05d3",
+        "created_at": "2020-03-21T06:30:46.111Z",
+        "updated_at": "2020-03-21T06:30:46.111Z",
         "__v": 0
     }
 }
