@@ -245,6 +245,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
 + **Money-Xiaolin-Auth: token_here....**
 
 - Body: type json
+id : note_id
 ```json
 {
 	"id": "5e75b223c8f9f63588460923"
@@ -264,7 +265,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
         ],
         "status": "COMPLETED",
         "totalCashIn": 0,
-        "totalCashOut": 10700000,
+        "totalCashOut": 5500000,
         "remainAmount": 0,
         "_id": "5e75b223c8f9f63588460923",
         "name": "Anh em cay chuoi update",
