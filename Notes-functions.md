@@ -10,11 +10,17 @@ https://moneyxiaolin.herokuapp.com/notes/add
 + members: this is list of ids member in Note
 ```json
 {
-	"data" : {
-		"name": "Anh em cay me",
-		"description": "text cc",
-		"members": ["5e71f1c5ac866115f4544217", "5e6b45818be76e28651e7e6f"]
-	}
+    "data": {
+    	"name": "Bia om",
+    	"description": " Om cc ",
+    	"members": [
+    		{ "user": "5e6e2577b51d5900043b05d3" },
+    		{ "user": "5e6e63d5b0cf180004c05d32" },
+    		{ "user": "5e6f25bdc7f09f00040e8558" }
+    	],
+    	"status": "OPENING"
+    	
+    }
 }
 ```
 
@@ -23,20 +29,34 @@ https://moneyxiaolin.herokuapp.com/notes/add
 {
     "note": {
         "transactions": [],
-        "members": [
-            "5e71f1c5ac866115f4544217",
-            "5e6b45818be76e28651e7e6f"
-        ],
-        "_id": "5e71f1d6ac866115f4544219",
-        "name": "Anh em cay me",
-        "description": "text cc",
-        "createdBy": "5e6b3e6383564121e7d8804b",
-        "admin": "5e6b3e6383564121e7d8804b",
         "status": "OPENING",
-        "totalAmount": 0,
+        "totalCashIn": 0,
+        "totalCashOut": 0,
         "remainAmount": 0,
-        "created_at": "2020-03-18T10:03:02.584Z",
-        "updated_at": "2020-03-18T10:03:02.584Z",
+        "_id": "5e75aec2b1266826d4997703",
+        "name": "Bia om",
+        "description": " Om cc ",
+        "members": [
+            {
+                "_id": "5e75aec2b1266826d4997704",
+                "user": "5e6e2577b51d5900043b05d3"
+            },
+            {
+                "_id": "5e75aec2b1266826d4997705",
+                "user": "5e6e63d5b0cf180004c05d32"
+            },
+            {
+                "_id": "5e75aec2b1266826d4997706",
+                "user": "5e6f25bdc7f09f00040e8558"
+            },
+            {
+                "_id": "5e75aec2b1266826d4997707"
+            }
+        ],
+        "createdBy": "5e6e2577b51d5900043b05d3",
+        "admin": "5e6e2577b51d5900043b05d3",
+        "created_at": "2020-03-21T06:05:54.888Z",
+        "updated_at": "2020-03-21T06:05:54.888Z",
         "__v": 0
     }
 }
@@ -45,9 +65,6 @@ https://moneyxiaolin.herokuapp.com/notes/add
 
 ## 2.1. By user logging in
 - Path: https://moneyxiaolin.herokuapp.com/notes/me
-
-## 2.2. By ID note
-- Path: https://moneyxiaolin.herokuapp.com/notes/id/5e72503621a2400e94564d1e
 - Method : **GET**
 - Header: 
 + **Content-type: application/json**
@@ -59,57 +76,104 @@ https://moneyxiaolin.herokuapp.com/notes/add
     "notes": [
         {
             "transactions": [],
+            "status": "OPENING",
+            "totalCashIn": 0,
+            "totalCashOut": 0,
+            "remainAmount": 0,
+            "_id": "5e75aec2b1266826d4997703",
+            "name": "Bia om",
+            "description": " Om cc ",
             "members": [
                 {
-                    "username": "tkdanh1",
-                    "fullName": "Le danh"
-                }
-            ],
-            "totalAmount": 0,
-            "remainAmount": 0,
-            "_id": "5e71e0507c4f327eb7f899cf",
-            "name": "Anh em cay khe",
-            "description": "text cc",
-            "createdBy": {
-                "username": "tkdanh1",
-                "fullName": "Le danh"
-            },
-            "admin": {
-                "username": "tkdanh1",
-                "fullName": "Le danh"
-            },
-            "status": "OPENING",
-            "created_at": "2020-03-18T08:48:16.398Z",
-            "updated_at": "2020-03-19T03:41:28.694Z",
-            "__v": 0
-        },
-        {
-            "transactions": [],
-            "members": [
+                    "_id": "5e75aec2b1266826d4997704",
+                    "user": {
+                        "fullName": "T. K.D",
+                        "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+                    }
+                },
                 {
-                    "username": "tkdanh1",
-                    "fullName": "Le danh"
+                    "_id": "5e75aec2b1266826d4997705",
+                    "user": null
+                },
+                {
+                    "_id": "5e75aec2b1266826d4997706",
+                    "user": null
+                },
+                {
+                    "_id": "5e75aec2b1266826d4997707"
                 }
             ],
-            "totalAmount": 0,
-            "remainAmount": 0,
-            "_id": "5e71e357fd95f9026ff48a35",
-            "name": "Anh em cay chuoi",
-            "description": "text cc",
             "createdBy": {
-                "username": "tkdanh1",
-                "fullName": "Le danh"
+                "fullName": "T. K.D",
+                "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
             },
             "admin": {
-                "username": "tkdanh1",
-                "fullName": "Le danh"
+                "fullName": "T. K.D",
+                "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
             },
-            "status": "OPENING",
-            "created_at": "2020-03-18T09:01:11.868Z",
-            "updated_at": "2020-03-18T09:01:11.868Z",
+            "created_at": "2020-03-21T06:05:54.888Z",
+            "updated_at": "2020-03-21T06:05:54.888Z",
             "__v": 0
         }
     ]
+}
+```
+## 2.2. By ID note
+- Path: https://moneyxiaolin.herokuapp.com/notes/id/5e72503621a2400e94564d1e
+- Method : **GET**
+- Header: 
++ **Content-type: application/json**
++ **Money-Xiaolin-Auth: token_here....**
+- Data response:
+```json
+{
+    "notes": {
+        "transactions": [],
+        "status": "OPENING",
+        "totalCashIn": 0,
+        "totalCashOut": 0,
+        "remainAmount": 0,
+        "_id": "5e75aec2b1266826d4997703",
+        "name": "Bia om",
+        "description": " Om cc ",
+        "members": [
+            {
+                "_id": "5e75aec2b1266826d4997704",
+                "user": {
+                    "fullName": "T. K.D",
+                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+                }
+            },
+            {
+                "_id": "5e75aec2b1266826d4997705",
+                "user": {
+                    "fullName": "Lnd",
+                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
+                }
+            },
+            {
+                "_id": "5e75aec2b1266826d4997706",
+                "user": {
+                    "fullName": "X T2 Fate",
+                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
+                }
+            },
+            {
+                "_id": "5e75aec2b1266826d4997707"
+            }
+        ],
+        "createdBy": {
+            "fullName": "T. K.D",
+            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+        },
+        "admin": {
+            "fullName": "T. K.D",
+            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+        },
+        "created_at": "2020-03-21T06:05:54.888Z",
+        "updated_at": "2020-03-21T06:05:54.888Z",
+        "__v": 0
+    }
 }
 ```
 # 3. Update Note
@@ -124,15 +188,17 @@ https://moneyxiaolin.herokuapp.com/notes/update
 
 ```json
 {
-	"id": "5e71e357fd95f9026ff48a35",
+	"id": "5e75b223c8f9f63588460923",
 	"data" : {
 		"name": "Anh em cay chuoi update",
 		"description": "update text cc",
 		"members": [
-				"5e71f1c5ac866115f4544217", "5e6b45818be76e28651e7e6f"
-			],
-		"status": "LOCKED",
-                "admin": "id of user admin" // this is optional, only use when needing to change note's admin
+    		{ "user": "5e6e2577b51d5900043b05d3" },
+    		{ "user": "5e6e63d5b0cf180004c05d32" },
+    		{ "user": "5e6f25bdc7f09f00040e8558" }
+    	],
+		"status": "OPENING",
+        "admin": "5e6e2577b51d5900043b05d3"
 	}
 }
 ```
@@ -142,20 +208,31 @@ https://moneyxiaolin.herokuapp.com/notes/update
 {
     "note": {
         "transactions": [],
-        "members": [
-            "5e71f1c5ac866115f4544217",
-            "5e6b45818be76e28651e7e6f"
-        ],
-        "totalAmount": 0,
+        "status": "OPENING",
+        "totalCashIn": 0,
+        "totalCashOut": 0,
         "remainAmount": 0,
-        "_id": "5e71e357fd95f9026ff48a35",
+        "_id": "5e75b223c8f9f63588460923",
         "name": "Anh em cay chuoi update",
         "description": "update text cc",
-        "createdBy": "5e6b3e6383564121e7d8804b",
-        "admin": "5e6b3e6383564121e7d8804b",
-        "status": "LOCKED",
-        "created_at": "2020-03-18T09:01:11.868Z",
-        "updated_at": "2020-03-19T04:41:46.095Z",
+        "members": [
+            {
+                "_id": "5e75b246c8f9f63588460928",
+                "user": "5e6e2577b51d5900043b05d3"
+            },
+            {
+                "_id": "5e75b246c8f9f63588460929",
+                "user": "5e6e63d5b0cf180004c05d32"
+            },
+            {
+                "_id": "5e75b246c8f9f6358846092a",
+                "user": "5e6f25bdc7f09f00040e8558"
+            }
+        ],
+        "admin": "5e6e2577b51d5900043b05d3",
+        "createdBy": "5e6e2577b51d5900043b05d3",
+        "created_at": "2020-03-21T06:20:19.890Z",
+        "updated_at": "2020-03-21T06:20:54.713Z",
         "__v": 0
     }
 }
