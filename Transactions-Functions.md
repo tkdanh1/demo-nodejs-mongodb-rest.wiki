@@ -18,20 +18,24 @@ https://moneyxiaolin.herokuapp.com/trans/add
 {
 	
 	"data" : {
-		"note": "5e71e0507c4f327eb7f899cf",
+		"note": "5e76de69fcfbb91a8482ec57",
 		"type": "OUT",
-		"title": "Matxa lanh manh",
-		"description": "mat xa tai 285 CMT8",
-		"value": 1400000,
-		"payer": "5e6b3e6383564121e7d8804b",
+		"title": "Cafe vong sung suong",
+		"description": "team building 1st",
+		"value": 1500000,
+		"payer": "5e6e2577b51d5900043b05d3",
 		"payments": [
 				{
-					"user": "5e6b3e6383564121e7d8804b",
-					"payment": 700000
+					"user": "5e6e2577b51d5900043b05d3",
+					"payment": 500000
 				},
 				{
-					"user": "5e6b4618746f5d28e8823253",
-					"payment": 700000
+					"user": "5e6e63d5b0cf180004c05d32",
+					"payment": 500000
+				},
+				{
+					"user": "5e6f25bdc7f09f00040e8558",
+					"payment": 500000
 				}
 				
 			]
@@ -44,34 +48,61 @@ https://moneyxiaolin.herokuapp.com/trans/add
 ```json
 {
     "trans": {
-        "value": 1400000,
+        "value": 1500000,
         "status": "CREATED",
         "deleted": false,
-        "_id": "5e74909348201d1fd1064332",
-        "note": "5e71e0507c4f327eb7f899cf",
+        "_id": "5e76ee559d41801734236973",
+        "note": "5e76de69fcfbb91a8482ec57",
         "type": "OUT",
-        "title": "Matxa lanh manh",
-        "description": "mat xa tai 285 CMT8",
-        "payer": "5e6b3e6383564121e7d8804b",
+        "title": "Cafe vong sung suong",
+        "description": "team building 1st",
+        "payer": {
+            "_id": "5e6e2577b51d5900043b05d3",
+            "fullName": "T. K.D",
+            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+        },
         "payments": [
             {
-                "payment": 700000,
-                "remain": 700000,
-                "_id": "5e74909348201d1fd1064333",
-                "user": "5e6b3e6383564121e7d8804b",
+                "payment": 500000,
+                "remain": 1000000,
+                "_id": "5e76ee559d41801734236974",
+                "user": {
+                    "_id": "5e6e2577b51d5900043b05d3",
+                    "fullName": "T. K.D",
+                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+                },
                 "type": "CASHBACK"
             },
             {
-                "payment": 700000,
-                "remain": -700000,
-                "_id": "5e74909348201d1fd1064334",
-                "user": "5e6b4618746f5d28e8823253",
+                "payment": 500000,
+                "remain": -500000,
+                "_id": "5e76ee559d41801734236975",
+                "user": {
+                    "_id": "5e6e63d5b0cf180004c05d32",
+                    "fullName": "Lnd",
+                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
+                },
+                "type": "DEBT"
+            },
+            {
+                "payment": 500000,
+                "remain": -500000,
+                "_id": "5e76ee559d41801734236976",
+                "user": {
+                    "_id": "5e6f25bdc7f09f00040e8558",
+                    "fullName": "X T2 Fate",
+                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
+                },
                 "type": "DEBT"
             }
         ],
-        "createdBy": "5e6b3e6383564121e7d8804b",
-        "created_at": "2020-03-20T09:44:51.107Z",
-        "updated_at": "2020-03-20T09:44:51.107Z",
+        "createdBy": {
+            "_id": "5e6e2577b51d5900043b05d3",
+            "fullName": "T. K.D",
+            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+        },
+        "created_at": "2020-03-22T04:49:25.857Z",
+        "updated_at": "2020-03-22T04:49:25.857Z",
         "__v": 0
     }
 }
@@ -87,20 +118,21 @@ https://moneyxiaolin.herokuapp.com/trans/add
 {
 	
 	"data" : {
-		"note": "5e71e0507c4f327eb7f899cf",
+		"note": "5e76de69fcfbb91a8482ec57",
 		"type": "OUT",
-		"title": "Matxa lanh manh",
-		"description": "mat xa tai 285 CMT8",
-		"value": 1400000,
-		"payer": "5e6b3e6383564121e7d8804b",
+		"title": "Matxa yoni",
+		"description": "team building 2nd",
+		"value": 1500000,
+		"payer": "5e6e2577b51d5900043b05d3",
 		"payments": [
+				
 				{
-					"user": "5e6b3e6383564121e7d8804b",
-					"payment": 0 // it means they do not join this transaction
+					"user": "5e6e63d5b0cf180004c05d32",
+					"payment": 700000
 				},
 				{
-					"user": "5e6b4618746f5d28e8823253",
-					"payment": 700000
+					"user": "5e6f25bdc7f09f00040e8558",
+					"payment": 800000
 				}
 				
 			]
@@ -113,34 +145,61 @@ https://moneyxiaolin.herokuapp.com/trans/add
 ```json
 {
     "trans": {
-        "value": 1400000,
+        "value": 1500000,
         "status": "CREATED",
         "deleted": false,
-        "_id": "5e74909348201d1fd1064332",
-        "note": "5e71e0507c4f327eb7f899cf",
+        "_id": "5e76ec87a9d13031bcf37da8",
+        "note": "5e76de69fcfbb91a8482ec57",
         "type": "OUT",
-        "title": "Matxa lanh manh",
-        "description": "mat xa tai 285 CMT8",
-        "payer": "5e6b3e6383564121e7d8804b",
+        "title": "Matxa yoni",
+        "description": "team building 2nd",
+        "payer": {
+            "_id": "5e6e2577b51d5900043b05d3",
+            "fullName": "T. K.D",
+            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+        },
         "payments": [
             {
-                "payment": 0, //this mean they do not join this transaction, but they paid for this
-                "remain": 1400000, // so they will receive 100% paid amount from others
-                "_id": "5e74909348201d1fd1064333",
-                "user": "5e6b3e6383564121e7d8804b",
-                "type": "CASHBACK"
+                "payment": 700000, // user payment
+                "remain": -700000, // this is remain amount, if if is negative, it means this user have to pay more in the future
+                "_id": "5e76ec87a9d13031bcf37da9",
+                "user": {
+                    "_id": "5e6e63d5b0cf180004c05d32",
+                    "fullName": "Lnd",
+                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
+                },
+                "type": "DEBT" // mark this payment is a debt amount
             },
             {
-                "payment": 1400000,
-                "remain": -1400000,
-                "_id": "5e74909348201d1fd1064334",
-                "user": "5e6b4618746f5d28e8823253",
+                "payment": 800000,
+                "remain": -800000,
+                "_id": "5e76ec87a9d13031bcf37daa",
+                "user": {
+                    "_id": "5e6f25bdc7f09f00040e8558",
+                    "fullName": "X T2 Fate",
+                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
+                },
                 "type": "DEBT"
+            },
+            {
+                "payment": 0,
+                "remain": 1500000,
+                "_id": "5e76ec87a9d13031bcf37dab",
+                "user": {
+                    "_id": "5e6e2577b51d5900043b05d3",
+                    "fullName": "T. K.D",
+                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+                },
+                "type": "CASHBACK" // this user does not use any amount is transaction, but they paid for it.
             }
         ],
-        "createdBy": "5e6b3e6383564121e7d8804b",
-        "created_at": "2020-03-20T09:44:51.107Z",
-        "updated_at": "2020-03-20T09:44:51.107Z",
+        "createdBy": {
+            "_id": "5e6e2577b51d5900043b05d3",
+            "fullName": "T. K.D",
+            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+        },
+        "created_at": "2020-03-22T04:41:43.654Z",
+        "updated_at": "2020-03-22T04:41:43.654Z",
         "__v": 0
     }
 }
