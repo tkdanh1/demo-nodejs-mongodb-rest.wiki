@@ -307,42 +307,61 @@ id : note_id
 {
     "note": {
         "transactions": [
-            "5e75b451c8f9f6358846093b",
-            "5e75b472c8f9f6358846093f",
-            "5e75b496c8f9f63588460943"
+            "5e76ec23a9d13031bcf37da4",
+            "5e76ec87a9d13031bcf37da8",
+            "5e76ee559d41801734236973"
         ],
         "status": "COMPLETED",
         "totalCashIn": 0,
-        "totalCashOut": 5500000,
+        "totalCashOut": 3000000, // total amount for all transactions in this note
         "remainAmount": 0,
-        "_id": "5e75b223c8f9f63588460923",
+        "_id": "5e76de69fcfbb91a8482ec57",
         "name": "Anh em cay chuoi update",
         "description": "update text cc",
         "members": [
             {
-                "_id": "5e75b246c8f9f63588460928",
-                "user": "5e6e2577b51d5900043b05d3",
-                "totalPayment": 1500000,
-                "totalRemain": 4000000
+                "isLeft": false,
+                "_id": "5e76eb4ac1c7c50270079079",
+                "user": {
+                    "_id": "5e6e2577b51d5900043b05d3",
+                    "fullName": "T. K.D",
+                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+                },
+                "totalPayment": 500000,
+                "totalRemain": 2500000 // if it is possitive, user will receive this amount from others who have negative amount
             },
             {
-                "_id": "5e75b246c8f9f63588460929",
-                "user": "5e6e63d5b0cf180004c05d32",
-                "totalPayment": 1900000,
-                "totalRemain": -1900000
+                "isLeft": false,
+                "_id": "5e76eb4ac1c7c5027007907a",
+                "user": {
+                    "_id": "5e6e63d5b0cf180004c05d32",
+                    "fullName": "Lnd",
+                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
+                },
+                "totalPayment": 1200000,
+                "totalRemain": -1200000 // if it is negative, this user have to pay more
             },
             {
-                "_id": "5e75b246c8f9f6358846092a",
-                "user": "5e6f25bdc7f09f00040e8558",
-                "totalPayment": 2100000,
-                "totalRemain": -2100000
+                "isLeft": false,
+                "_id": "5e76eb4ac1c7c5027007907b",
+                "user": {
+                    "_id": "5e6f25bdc7f09f00040e8558",
+                    "fullName": "X T2 Fate",
+                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
+                },
+                "totalPayment": 1300000,
+                "totalRemain": -1300000 // if it is negative, this user have to pay more
             }
         ],
-        "admin": "5e6e2577b51d5900043b05d3",
+        "admin": {
+            "_id": "5e6e2577b51d5900043b05d3",
+            "fullName": "T. K.D",
+            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+        },
         "createdBy": "5e6e2577b51d5900043b05d3",
-        "created_at": "2020-03-21T06:20:19.890Z",
-        "updated_at": "2020-03-21T08:27:23.932Z",
-        "__v": 6
+        "created_at": "2020-03-22T03:41:29.462Z",
+        "updated_at": "2020-03-22T04:49:25.886Z",
+        "__v": 3
     }
 }
 ```
