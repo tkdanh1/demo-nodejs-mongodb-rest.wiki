@@ -377,6 +377,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
 + **Content-type: application/json**
 + **Money-Xiaolin-Auth: token_here....**
 
+** Status: COMPLETED / OPENING 
 - Body: type json
 id : note_id
 ```json
