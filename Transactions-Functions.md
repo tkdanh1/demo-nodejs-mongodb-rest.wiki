@@ -80,6 +80,72 @@ https://moneyxiaolin.herokuapp.com/trans/add
 ### 1.1.2. If payer is NOT IN payments
 * they do not pay anything, so they will receive 100% amount what they paid for others.
 
+- Body: type json
++ members: this is list of ids member in Note
+
+```json
+{
+	
+	"data" : {
+		"note": "5e71e0507c4f327eb7f899cf",
+		"type": "OUT",
+		"title": "Matxa lanh manh",
+		"description": "mat xa tai 285 CMT8",
+		"value": 1400000,
+		"payer": "5e6b3e6383564121e7d8804b",
+		"payments": [
+				{
+					"user": "5e6b3e6383564121e7d8804b",
+					"payment": 0 // it means they do not join this transaction
+				},
+				{
+					"user": "5e6b4618746f5d28e8823253",
+					"payment": 700000
+				}
+				
+			]
+		
+	}
+}
+```
+
+- Response:
+```json
+{
+    "trans": {
+        "value": 1400000,
+        "status": "CREATED",
+        "deleted": false,
+        "_id": "5e74909348201d1fd1064332",
+        "note": "5e71e0507c4f327eb7f899cf",
+        "type": "OUT",
+        "title": "Matxa lanh manh",
+        "description": "mat xa tai 285 CMT8",
+        "payer": "5e6b3e6383564121e7d8804b",
+        "payments": [
+            {
+                "payment": 0, //this mean they do not join this transaction, but they paid for this
+                "remain": 1400000, // so they will receive 100% paid amount from others
+                "_id": "5e74909348201d1fd1064333",
+                "user": "5e6b3e6383564121e7d8804b",
+                "type": "CASHBACK"
+            },
+            {
+                "payment": 1400000,
+                "remain": -1400000,
+                "_id": "5e74909348201d1fd1064334",
+                "user": "5e6b4618746f5d28e8823253",
+                "type": "DEBT"
+            }
+        ],
+        "createdBy": "5e6b3e6383564121e7d8804b",
+        "created_at": "2020-03-20T09:44:51.107Z",
+        "updated_at": "2020-03-20T09:44:51.107Z",
+        "__v": 0
+    }
+}
+```
+
 ## 1.2. Transaction IN
 
 # 2. Get transaction
