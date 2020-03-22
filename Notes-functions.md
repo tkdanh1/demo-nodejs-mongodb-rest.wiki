@@ -287,7 +287,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
     }
 }
 ```
-# 4. Finish Note
+# 4. Complete Note and Share money
 
 - Path: https://moneyxiaolin.herokuapp.com/notes/complete
 - Method : **PUT**
