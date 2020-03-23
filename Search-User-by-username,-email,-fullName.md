@@ -1,8 +1,10 @@
 - Path: https://moneyxiaolin.herokuapp.com/users/search/this_is_keyword
-- Method: GET
+- Method: **GET**
 - Header: 
- Content-type: application/json
- Money-Xiaolin-Auth: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+
+ _Content-type: application/json_
+
+ _Money-Xiaolin-Auth: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."_
 - Data response:
 ```json
 {
