@@ -209,7 +209,7 @@ https://moneyxiaolin.herokuapp.com/trans/add
 
 # 2. Get transaction
 ## 2.1. By transaction ID
-- Path: https://moneyxiaolin.herokuapp.com/trans/id/5e74ea590d65a105f44d6981
+- Path: https://moneyxiaolin.herokuapp.com/trans/id/5e7ab3a349838a030a8750eb
 - Method : **GET**
 - Header: 
 * 1.  Content-type: application/json
@@ -218,41 +218,72 @@ https://moneyxiaolin.herokuapp.com/trans/add
 ```json
 {
     "trans": {
-        "value": 1500000,
+        "value": 800000,
         "status": "CREATED",
         "deleted": false,
-        "_id": "5e74ea590d65a105f44d6981",
-        "note": "5e72503621a2400e94564d1e",
+        "_id": "5e7ab3a349838a030a8750eb",
+        "note": "5e79cf95dc86410783701563",
         "type": "OUT",
-        "title": "Matxa Yoni",
-        "description": "mat xa tai 1285 CMT8",
-        "payer": "5e72503621a2400e94564d1e",
+        "title": "Matxa yoni",
+        "description": "mat xa tai 285 CMT8",
+        "payer": {
+            "_id": "5e6b3e6383564121e7d8804b",
+            "username": "tkdanh1",
+            "fullName": "Le danh"
+        },
         "payments": [
             {
-                "payment": 750000,
-                "remain": -750000,
-                "_id": "5e74ee32c63f82362c88d679",
-                "user": "5e6f25bdc7f09f00040e8558",
+                "payment": 200000,
+                "remain": -200000,
+                "_id": "5e7ab3a349838a030a8750ec",
+                "user": {
+                    "_id": "5e6b45818be76e28651e7e6f",
+                    "fullName": "Lnd",
+                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
+                },
                 "type": "DEBT"
             },
             {
-                "payment": 750000,
-                "remain": -750000,
-                "_id": "5e74ee32c63f82362c88d67a",
-                "user": "5e6fa5b588dd5e1294062e8a",
+                "payment": 200000,
+                "remain": -200000,
+                "_id": "5e7ab3a349838a030a8750ed",
+                "user": {
+                    "_id": "5e6b4618746f5d28e8823253",
+                    "fullName": "T. K.D",
+                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+                },
                 "type": "DEBT"
             },
             {
-                "payment": 0,
-                "remain": 1500000,
-                "_id": "5e74ee32c63f82362c88d67b",
-                "user": "5e72503621a2400e94564d1e",
+                "payment": 200000,
+                "remain": -200000,
+                "_id": "5e7ab3a349838a030a8750ee",
+                "user": {
+                    "_id": "5e71f1c5ac866115f4544217",
+                    "username": "tkdanh2",
+                    "fullName": "Danh Danh"
+                },
+                "type": "DEBT"
+            },
+            {
+                "payment": 200000,
+                "remain": 600000,
+                "_id": "5e7ab3a349838a030a8750ef",
+                "user": {
+                    "_id": "5e6b3e6383564121e7d8804b",
+                    "username": "tkdanh1",
+                    "fullName": "Le danh"
+                },
                 "type": "CASHBACK"
             }
         ],
-        "createdBy": "5e6fa5b588dd5e1294062e8a",
-        "created_at": "2020-03-20T16:07:53.813Z",
-        "updated_at": "2020-03-20T16:24:18.029Z",
+        "createdBy": {
+            "_id": "5e6b3e6383564121e7d8804b",
+            "username": "tkdanh1",
+            "fullName": "Le danh"
+        },
+        "created_at": "2020-03-25T01:28:03.909Z",
+        "updated_at": "2020-03-25T01:28:03.909Z",
         "__v": 0
     }
 }
@@ -268,41 +299,72 @@ https://moneyxiaolin.herokuapp.com/trans/add
 {
     "trans": [
         {
-            "value": 1500000,
+            "value": 800000,
             "status": "CREATED",
             "deleted": false,
-            "_id": "5e74ea590d65a105f44d6981",
-            "note": "5e72503621a2400e94564d1e",
+            "_id": "5e7ab3a349838a030a8750eb",
+            "note": "5e79cf95dc86410783701563",
             "type": "OUT",
-            "title": "Matxa Yoni",
-            "description": "mat xa tai 1285 CMT8",
-            "payer": "5e72503621a2400e94564d1e",
+            "title": "Matxa yoni",
+            "description": "mat xa tai 285 CMT8",
+            "payer": {
+                "_id": "5e6b3e6383564121e7d8804b",
+                "username": "tkdanh1",
+                "fullName": "Le danh"
+            },
             "payments": [
                 {
-                    "payment": 750000,
-                    "remain": -750000,
-                    "_id": "5e74ee32c63f82362c88d679",
-                    "user": "5e6f25bdc7f09f00040e8558",
+                    "payment": 200000,
+                    "remain": -200000,
+                    "_id": "5e7ab3a349838a030a8750ec",
+                    "user": {
+                        "_id": "5e6b45818be76e28651e7e6f",
+                        "fullName": "Lnd",
+                        "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
+                    },
                     "type": "DEBT"
                 },
                 {
-                    "payment": 750000,
-                    "remain": -750000,
-                    "_id": "5e74ee32c63f82362c88d67a",
-                    "user": "5e6fa5b588dd5e1294062e8a",
+                    "payment": 200000,
+                    "remain": -200000,
+                    "_id": "5e7ab3a349838a030a8750ed",
+                    "user": {
+                        "_id": "5e6b4618746f5d28e8823253",
+                        "fullName": "T. K.D",
+                        "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+                    },
                     "type": "DEBT"
                 },
                 {
-                    "payment": 0,
-                    "remain": 1500000,
-                    "_id": "5e74ee32c63f82362c88d67b",
-                    "user": "5e72503621a2400e94564d1e",
+                    "payment": 200000,
+                    "remain": -200000,
+                    "_id": "5e7ab3a349838a030a8750ee",
+                    "user": {
+                        "_id": "5e71f1c5ac866115f4544217",
+                        "username": "tkdanh2",
+                        "fullName": "Danh Danh"
+                    },
+                    "type": "DEBT"
+                },
+                {
+                    "payment": 200000,
+                    "remain": 600000,
+                    "_id": "5e7ab3a349838a030a8750ef",
+                    "user": {
+                        "_id": "5e6b3e6383564121e7d8804b",
+                        "username": "tkdanh1",
+                        "fullName": "Le danh"
+                    },
                     "type": "CASHBACK"
                 }
             ],
-            "createdBy": "5e6fa5b588dd5e1294062e8a",
-            "created_at": "2020-03-20T16:07:53.813Z",
-            "updated_at": "2020-03-20T16:24:18.029Z",
+            "createdBy": {
+                "_id": "5e6b3e6383564121e7d8804b",
+                "username": "tkdanh1",
+                "fullName": "Le danh"
+            },
+            "created_at": "2020-03-25T01:28:03.909Z",
+            "updated_at": "2020-03-25T01:28:03.909Z",
             "__v": 0
         }
     ]
