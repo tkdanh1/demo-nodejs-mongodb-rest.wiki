@@ -86,6 +86,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
 # 2. Get Notes
 
 ## 2.1. By user logging in
+
 - Path: https://moneyxiaolin.herokuapp.com/notes/me
 - Method : **GET**
 - Header: 
@@ -97,75 +98,45 @@ https://moneyxiaolin.herokuapp.com/notes/add
 {
     "notes": [
         {
-            "transactions": [
-                {
-                    "value": 1500000,
-                    "_id": "5e76f72af770e3334cb3b04b",
-                    "type": "OUT",
-                    "title": "Cafe vong sung suong"
-                },
-                {
-                    "value": 3000000,
-                    "_id": "5e76f784f770e3334cb3b04f",
-                    "type": "OUT",
-                    "title": "Mat xa yoni"
-                }
-            ],
             "status": "OPENING",
             "totalCashIn": 0,
-            "totalCashOut": 4500000,
+            "totalCashOut": 800000,
             "remainAmount": 0,
-            "_id": "5e76f370869afd24f4864528",
-            "name": "Team building",
-            "description": " Farmi building",
+            "_id": "5e79cf95dc86410783701563",
+            "name": "Anh em cay chuoi update",
+            "description": "Update, them thang ml Hung android",
             "members": [
                 {
-                    "isLeft": false,
-                    "totalPayment": 1500000,
-                    "totalRemain": 3000000,
-                    "_id": "5e76f370869afd24f4864529",
                     "user": {
-                        "_id": "5e6e2577b51d5900043b05d3",
+                        "_id": "5e6b45818be76e28651e7e6f",
+                        "fullName": "Lnd",
+                        "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
+                    }
+                },
+                {
+                    "user": {
+                        "_id": "5e6b4618746f5d28e8823253",
                         "fullName": "T. K.D",
                         "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
                     }
                 },
                 {
-                    "isLeft": false,
-                    "totalPayment": 1500000,
-                    "totalRemain": -1500000,
-                    "_id": "5e76f370869afd24f486452a",
                     "user": {
-                        "_id": "5e6e63d5b0cf180004c05d32",
-                        "fullName": "Lnd",
-                        "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
+                        "_id": "5e71f1c5ac866115f4544217",
+                        "username": "tkdanh2",
+                        "fullName": "Danh Danh"
                     }
                 },
                 {
-                    "isLeft": false,
-                    "totalPayment": 1500000,
-                    "totalRemain": -1500000,
-                    "_id": "5e76f370869afd24f486452b",
                     "user": {
-                        "_id": "5e6f25bdc7f09f00040e8558",
-                        "fullName": "X T2 Fate",
-                        "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
+                        "_id": "5e6b3e6383564121e7d8804b",
+                        "username": "tkdanh1",
+                        "fullName": "Le danh"
                     }
                 }
             ],
-            "admin": {
-                "_id": "5e6e2577b51d5900043b05d3",
-                "fullName": "T. K.D",
-                "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-            },
-            "createdBy": {
-                "_id": "5e6e2577b51d5900043b05d3",
-                "fullName": "T. K.D",
-                "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-            },
-            "created_at": "2020-03-22T05:11:12.651Z",
-            "updated_at": "2020-03-22T05:28:36.462Z",
-            "__v": 2
+            "created_at": "2020-03-24T09:15:01.544Z",
+            "updated_at": "2020-03-25T01:28:03.921Z"
         }
     ]
 }
