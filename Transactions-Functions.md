@@ -48,7 +48,7 @@
 - Response:
 ```json
 {
-    "trans": {
+    "transaction": {
         "value": 800000,
         "users": [
             {
