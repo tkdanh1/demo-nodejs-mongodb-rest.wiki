@@ -48,7 +48,7 @@
 - Response:
 ```json
 {
-    "transaction": {
+    "trans": {
         "value": 800000,
         "users": [
             {
@@ -111,11 +111,8 @@
 ```json
 {
     "trans": {
-        "value": 800000,
         "status": "CREATED",
-        "deleted": false,
-        "_id": "5e7ab3a349838a030a8750eb",
-        "note": "5e79cf95dc86410783701563",
+        "_id": "5e7c4f4ea22a4c02dcb8527c",
         "type": "OUT",
         "title": "Matxa yoni",
         "description": "mat xa tai 285 CMT8",
@@ -124,61 +121,84 @@
             "username": "tkdanh1",
             "fullName": "Le danh"
         },
-        "payments": [
-            {
-                "payment": 200000,
-                "remain": -200000,
-                "_id": "5e7ab3a349838a030a8750ec",
-                "user": {
-                    "_id": "5e6b45818be76e28651e7e6f",
-                    "fullName": "Lnd",
-                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
-                },
-                "type": "DEBT"
-            },
-            {
-                "payment": 200000,
-                "remain": -200000,
-                "_id": "5e7ab3a349838a030a8750ed",
-                "user": {
-                    "_id": "5e6b4618746f5d28e8823253",
-                    "fullName": "T. K.D",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-                },
-                "type": "DEBT"
-            },
-            {
-                "payment": 200000,
-                "remain": -200000,
-                "_id": "5e7ab3a349838a030a8750ee",
-                "user": {
-                    "_id": "5e71f1c5ac866115f4544217",
-                    "username": "tkdanh2",
-                    "fullName": "Danh Danh"
-                },
-                "type": "DEBT"
-            },
-            {
-                "payment": 200000,
-                "remain": 600000,
-                "_id": "5e7ab3a349838a030a8750ef",
-                "user": {
-                    "_id": "5e6b3e6383564121e7d8804b",
-                    "username": "tkdanh1",
-                    "fullName": "Le danh"
-                },
-                "type": "CASHBACK"
-            }
-        ],
         "createdBy": {
             "_id": "5e6b3e6383564121e7d8804b",
             "username": "tkdanh1",
             "fullName": "Le danh"
         },
-        "created_at": "2020-03-25T01:28:03.909Z",
-        "updated_at": "2020-03-25T01:28:03.909Z",
-        "__v": 0
-    }
+        "created_at": "2020-03-26T06:44:30.441Z",
+        "updated_at": "2020-03-26T06:44:30.441Z"
+    },
+    "trackings": [
+        {
+            "payment": 200000,
+            "remain": -200000,
+            "deleted": false,
+            "_id": "5e7c4f4ea22a4c02dcb8527d",
+            "user": {
+                "_id": "5e6b45818be76e28651e7e6f",
+                "fullName": "Lnd",
+                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
+            },
+            "note": "5e7c1b9786e56f4ec1c20323",
+            "trans": "5e7c4f4ea22a4c02dcb8527c",
+            "type": "DEBT",
+            "__v": 0,
+            "created_at": "2020-03-26T06:44:30.453Z",
+            "updated_at": "2020-03-26T06:44:30.453Z"
+        },
+        {
+            "payment": 200000,
+            "remain": -200000,
+            "deleted": false,
+            "_id": "5e7c4f4ea22a4c02dcb8527e",
+            "user": {
+                "_id": "5e6b4618746f5d28e8823253",
+                "fullName": "T. K.D",
+                "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+            },
+            "note": "5e7c1b9786e56f4ec1c20323",
+            "trans": "5e7c4f4ea22a4c02dcb8527c",
+            "type": "DEBT",
+            "__v": 0,
+            "created_at": "2020-03-26T06:44:30.453Z",
+            "updated_at": "2020-03-26T06:44:30.453Z"
+        },
+        {
+            "payment": 200000,
+            "remain": -200000,
+            "deleted": false,
+            "_id": "5e7c4f4ea22a4c02dcb8527f",
+            "user": {
+                "_id": "5e71f1c5ac866115f4544217",
+                "username": "tkdanh2",
+                "fullName": "Danh Danh"
+            },
+            "note": "5e7c1b9786e56f4ec1c20323",
+            "trans": "5e7c4f4ea22a4c02dcb8527c",
+            "type": "DEBT",
+            "__v": 0,
+            "created_at": "2020-03-26T06:44:30.453Z",
+            "updated_at": "2020-03-26T06:44:30.453Z"
+        },
+        {
+            "payment": 200000,
+            "remain": 600000,
+            "deleted": false,
+            "_id": "5e7c4f4ea22a4c02dcb85280",
+            "user": {
+                "_id": "5e6b3e6383564121e7d8804b",
+                "username": "tkdanh1",
+                "fullName": "Le danh"
+            },
+            "note": "5e7c1b9786e56f4ec1c20323",
+            "trans": "5e7c4f4ea22a4c02dcb8527c",
+            "type": "CASHBACK",
+            "__v": 0,
+            "created_at": "2020-03-26T06:44:30.453Z",
+            "updated_at": "2020-03-26T06:44:30.453Z"
+        }
+    ]
 }
 ```
 ## 2.2. By Notes ID
