@@ -32,7 +32,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
         "status": "OPENING",
         "totalCashIn": 0,
         "totalCashOut": 0,
-        "remainAmount": 0,
+        "totalRemain": 0,
         "_id": "5e76de69fcfbb91a8482ec57", // this is noteID
         "name": "Team building",
         "description": " Farmi building",
