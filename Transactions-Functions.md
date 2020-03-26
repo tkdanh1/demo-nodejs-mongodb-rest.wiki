@@ -1,141 +1,45 @@
 # 1. Add transaction
 ## 1.1. Transaction OUT
 
-### 1.1.1. If payer is IN payment
-* they have to pay an amount, and will receive the cash back
-
-- Path: 
-https://moneyxiaolin.herokuapp.com/trans/add
+- Path: https://moneyxiaolin.herokuapp.com/trans/add
 - Method : **POST**
 - Header: 
 * 1.  Content-type: application/json
 * 1.  Money-Xiaolin-Auth: token_here....
 
 - Body: type json
-+ members: this is list of ids member in Note
++ payments: this is list of ids member in Note
 
 ```json
 {
 	
 	"data" : {
-		"note": "5e76de69fcfbb91a8482ec57",
-		"type": "OUT",
-		"title": "Cafe vong sung suong",
-		"description": "team building 1st",
-		"value": 1500000,
-		"payer": "5e6e2577b51d5900043b05d3",
-		"payments": [
-				{
-					"user": "5e6e2577b51d5900043b05d3",
-					"payment": 500000
-				},
-				{
-					"user": "5e6e63d5b0cf180004c05d32",
-					"payment": 500000
-				},
-				{
-					"user": "5e6f25bdc7f09f00040e8558",
-					"payment": 500000
-				}
-				
-			]
-		
-	}
-}
-```
-
-- Response:
-```json
-{
-    "trans": {
-        "value": 1500000,
-        "status": "CREATED",
-        "deleted": false,
-        "_id": "5e76ee559d41801734236973",
-        "note": "5e76de69fcfbb91a8482ec57",
-        "type": "OUT",
-        "title": "Cafe vong sung suong",
-        "description": "team building 1st",
-        "payer": {
-            "_id": "5e6e2577b51d5900043b05d3",
-            "fullName": "T. K.D",
-            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-        },
-        "payments": [
-            {
-                "payment": 500000,
-                "remain": 1000000,
-                "_id": "5e76ee559d41801734236974",
-                "user": {
-                    "_id": "5e6e2577b51d5900043b05d3",
-                    "fullName": "T. K.D",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-                },
-                "type": "CASHBACK"
-            },
-            {
-                "payment": 500000,
-                "remain": -500000,
-                "_id": "5e76ee559d41801734236975",
-                "user": {
-                    "_id": "5e6e63d5b0cf180004c05d32",
-                    "fullName": "Lnd",
-                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
-                },
-                "type": "DEBT"
-            },
-            {
-                "payment": 500000,
-                "remain": -500000,
-                "_id": "5e76ee559d41801734236976",
-                "user": {
-                    "_id": "5e6f25bdc7f09f00040e8558",
-                    "fullName": "X T2 Fate",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
-                },
-                "type": "DEBT"
-            }
-        ],
-        "createdBy": {
-            "_id": "5e6e2577b51d5900043b05d3",
-            "fullName": "T. K.D",
-            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-        },
-        "created_at": "2020-03-22T04:49:25.857Z",
-        "updated_at": "2020-03-22T04:49:25.857Z",
-        "__v": 0
-    }
-}
-```
-
-### 1.1.2. If payer is NOT IN payments
-* they do not pay anything, so they will receive 100% amount what they paid for others.
-
-- Body: type json
-+ members: this is list of ids member in Note
-
-```json
-{
-	
-	"data" : {
-		"note": "5e76de69fcfbb91a8482ec57",
+		"note": "5e7c1b9786e56f4ec1c20323",
 		"type": "OUT",
 		"title": "Matxa yoni",
-		"description": "team building 2nd",
-		"value": 1500000,
-		"payer": "5e6e2577b51d5900043b05d3",
+		"description": "mat xa tai 285 CMT8",
+		"value": 800000,
+		"payer": "5e6b3e6383564121e7d8804b",
 		"payments": [
-				
 				{
-					"user": "5e6e63d5b0cf180004c05d32",
-					"payment": 700000
+					"user": "5e6b45818be76e28651e7e6f",
+					"amount": 200000
 				},
 				{
-					"user": "5e6f25bdc7f09f00040e8558",
-					"payment": 800000
+					"user": "5e6b4618746f5d28e8823253",
+					"amount": 200000
+				},
+				{
+					"user": "5e71f1c5ac866115f4544217",
+					"amount": 200000
+				},
+				{
+					"user": "5e6b3e6383564121e7d8804b",
+					"amount": 200000
 				}
 				
 			]
+		
 		
 	}
 }
@@ -145,65 +49,54 @@ https://moneyxiaolin.herokuapp.com/trans/add
 ```json
 {
     "trans": {
-        "value": 1500000,
-        "status": "CREATED",
-        "deleted": false,
-        "_id": "5e76ec87a9d13031bcf37da8",
-        "note": "5e76de69fcfbb91a8482ec57",
-        "type": "OUT",
-        "title": "Matxa yoni",
-        "description": "team building 2nd",
-        "payer": {
-            "_id": "5e6e2577b51d5900043b05d3",
-            "fullName": "T. K.D",
-            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-        },
-        "payments": [
+        "value": 800000,
+        "users": [
             {
-                "payment": 700000, // user payment
-                "remain": -700000, // this is remain amount, if if is negative, it means this user have to pay more in the future
-                "_id": "5e76ec87a9d13031bcf37da9",
-                "user": {
-                    "_id": "5e6e63d5b0cf180004c05d32",
-                    "fullName": "Lnd",
-                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
-                },
-                "type": "DEBT" // mark this payment is a debt amount
+                "_id": "5e6b45818be76e28651e7e6f",
+                "fullName": "Lnd",
+                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
             },
             {
-                "payment": 800000,
-                "remain": -800000,
-                "_id": "5e76ec87a9d13031bcf37daa",
-                "user": {
-                    "_id": "5e6f25bdc7f09f00040e8558",
-                    "fullName": "X T2 Fate",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
-                },
-                "type": "DEBT"
+                "_id": "5e6b4618746f5d28e8823253",
+                "fullName": "T. K.D",
+                "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
             },
             {
-                "payment": 0,
-                "remain": 1500000,
-                "_id": "5e76ec87a9d13031bcf37dab",
-                "user": {
-                    "_id": "5e6e2577b51d5900043b05d3",
-                    "fullName": "T. K.D",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-                },
-                "type": "CASHBACK" // this user does not use any amount is transaction, but they paid for it.
+                "_id": "5e71f1c5ac866115f4544217",
+                "username": "tkdanh2",
+                "fullName": "Danh Danh"
+            },
+            {
+                "_id": "5e6b3e6383564121e7d8804b",
+                "username": "tkdanh1",
+                "fullName": "Le danh"
             }
         ],
-        "createdBy": {
-            "_id": "5e6e2577b51d5900043b05d3",
-            "fullName": "T. K.D",
-            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+        "status": "CREATED",
+        "deleted": false,
+        "_id": "5e7c4f4ea22a4c02dcb8527c",
+        "note": "5e7c1b9786e56f4ec1c20323",
+        "type": "OUT",
+        "title": "Matxa yoni",
+        "description": "mat xa tai 285 CMT8",
+        "payer": {
+            "_id": "5e6b3e6383564121e7d8804b",
+            "username": "tkdanh1",
+            "fullName": "Le danh"
         },
-        "created_at": "2020-03-22T04:41:43.654Z",
-        "updated_at": "2020-03-22T04:41:43.654Z",
+        "createdBy": {
+            "_id": "5e6b3e6383564121e7d8804b",
+            "username": "tkdanh1",
+            "fullName": "Le danh"
+        },
+        "created_at": "2020-03-26T06:44:30.441Z",
+        "updated_at": "2020-03-26T06:44:30.441Z",
         "__v": 0
     }
 }
 ```
+
+
 
 ## 1.2. Transaction IN
 
