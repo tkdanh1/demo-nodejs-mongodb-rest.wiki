@@ -321,21 +321,25 @@
 {
 	
 	"data" : {
-		"_id": "5e75b496c8f9f63588460943",
+		"_id": "5e7e06afb6032f05d48b09b2",
+		"note": "5e7cc2722f0fc8392051e757",
 		"type": "OUT",
-		"title": "Matxa yoni",
-		"description": "team building 2nd",
+		"title": "Update Cafe vong sung suong con ciu",
+		"description": "team building 3rd",
 		"value": 1500000,
 		"payer": "5e6e2577b51d5900043b05d3",
 		"payments": [
-				
+				{
+					"user": "5e721ed04b4c1b00049b7ffd",
+					"amount": 500000
+				},
 				{
 					"user": "5e6e63d5b0cf180004c05d32",
-					"payment": 700000
+					"amount": 500000
 				},
 				{
 					"user": "5e6f25bdc7f09f00040e8558",
-					"payment": 800000
+					"amount": 500000
 				}
 				
 			]
@@ -349,40 +353,48 @@ Data response
 {
     "trans": {
         "value": 1500000,
-        "status": "CREATED",
-        "deleted": false,
-        "_id": "5e75b496c8f9f63588460943",
-        "note": "5e75b223c8f9f63588460923",
-        "type": "OUT",
-        "title": "Matxa yoni",
-        "description": "team building 2nd",
-        "payer": "5e6e2577b51d5900043b05d3",
-        "payments": [
+        "users": [
             {
-                "payment": 700000,
-                "remain": -700000,
-                "_id": "5e75b496c8f9f63588460944",
-                "user": "5e6e63d5b0cf180004c05d32",
-                "type": "DEBT"
+                "_id": "5e721ed04b4c1b00049b7ffd",
+                "username": "HungVP1",
+                "fullName": "Vu Phi Hung"
             },
             {
-                "payment": 800000,
-                "remain": -800000,
-                "_id": "5e75b496c8f9f63588460945",
-                "user": "5e6f25bdc7f09f00040e8558",
-                "type": "DEBT"
+                "_id": "5e6e63d5b0cf180004c05d32",
+                "fullName": "Lnd",
+                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
             },
             {
-                "payment": 0,
-                "remain": 1500000,
-                "_id": "5e75b496c8f9f63588460946",
-                "user": "5e6e2577b51d5900043b05d3",
-                "type": "CASHBACK"
+                "_id": "5e6f25bdc7f09f00040e8558",
+                "fullName": "X T2 Fate",
+                "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
+            },
+            {
+                "_id": "5e6e2577b51d5900043b05d3",
+                "fullName": "T. K.D",
+                "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
             }
         ],
-        "createdBy": "5e6e2577b51d5900043b05d3",
-        "created_at": "2020-03-21T06:30:46.111Z",
-        "updated_at": "2020-03-21T06:30:46.111Z",
+        "remainAmount": 0,
+        "status": "CREATED",
+        "deleted": false,
+        "_id": "5e7e06afb6032f05d48b09b2",
+        "note": "5e7cc2722f0fc8392051e757",
+        "type": "OUT",
+        "title": "Update Cafe vong sung suong con ciu",
+        "description": "team building 3rd",
+        "payer": {
+            "_id": "5e6e2577b51d5900043b05d3",
+            "fullName": "T. K.D",
+            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+        },
+        "createdBy": {
+            "_id": "5e6e2577b51d5900043b05d3",
+            "fullName": "T. K.D",
+            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+        },
+        "created_at": "2020-03-27T13:59:11.437Z",
+        "updated_at": "2020-03-27T16:00:08.031Z",
         "__v": 0
     }
 }
