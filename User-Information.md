@@ -17,7 +17,7 @@ https://moneyxiaolin.herokuapp.com/users/update
     	"gender": "MALE",
     	"email": "tdanh1@gmail.com",
     	"phoneNumber": "0963231125",
-        "picture: "https://linkconheo.com"
+        "picture": "https://linkconheo.com"
     }
 }
 ```
