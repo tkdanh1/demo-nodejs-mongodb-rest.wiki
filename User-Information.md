@@ -16,7 +16,8 @@ https://moneyxiaolin.herokuapp.com/users/update
     	"birthDay": "13/06/1994",
     	"gender": "MALE",
     	"email": "tdanh1@gmail.com",
-    	"phoneNumber": "0963231125"
+    	"phoneNumber": "0963231125",
+        "picture: "https://linkconheo.com"
     }
 }
 ```
