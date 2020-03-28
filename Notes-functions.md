@@ -100,43 +100,93 @@ https://moneyxiaolin.herokuapp.com/notes/add
         {
             "status": "OPENING",
             "totalCashIn": 0,
-            "totalCashOut": 800000,
-            "remainAmount": 0,
-            "_id": "5e79cf95dc86410783701563",
-            "name": "Anh em cay chuoi update",
-            "description": "Update, them thang ml Hung android",
+            "totalCashOut": 0,
+            "totalRemain": 0,
+            "_id": "5e79e248cbccda0004822303",
             "members": [
                 {
                     "user": {
-                        "_id": "5e6b45818be76e28651e7e6f",
                         "fullName": "Lnd",
-                        "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
+                        "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
                     }
                 },
                 {
                     "user": {
-                        "_id": "5e6b4618746f5d28e8823253",
                         "fullName": "T. K.D",
                         "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
                     }
                 },
                 {
                     "user": {
-                        "_id": "5e71f1c5ac866115f4544217",
-                        "username": "tkdanh2",
-                        "fullName": "Danh Danh"
+                        "fullName": "X T2 Fate",
+                        "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
                     }
                 },
                 {
                     "user": {
-                        "_id": "5e6b3e6383564121e7d8804b",
-                        "username": "tkdanh1",
-                        "fullName": "Le danh"
+                        "fullName": "Văn Tiến Tú",
+                        "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=2792463980822072&height=50&width=50&ext=1586941541&hash=AeSUs6blF2l6dpei"
+                    }
+                },
+                {
+                    "user": {
+                        "username": "HungVP1",
+                        "fullName": "Vu Phi Hung"
+                    }
+                },
+                {
+                    "user": {
+                        "username": "ahihi01",
+                        "fullName": "Ahihi"
+                    }
+                },
+                {
+                    "user": {
+                        "username": "vantientu",
+                        "fullName": "Tu"
+                    }
+                },
+                {
+                    "user": {
+                        "username": "vantientu",
+                        "fullName": "Tu"
                     }
                 }
             ],
-            "created_at": "2020-03-24T09:15:01.544Z",
-            "updated_at": "2020-03-25T01:28:03.921Z"
+            "name": "SO GI",
+            "created_at": "2020-03-24T10:34:48.086Z",
+            "updated_at": "2020-03-24T10:34:48.086Z"
+        },
+        {
+            "status": "OPENING",
+            "totalCashIn": 0,
+            "totalCashOut": 1500000,
+            "totalRemain": 0,
+            "_id": "5e7cc2722f0fc8392051e757",
+            "name": "Team building",
+            "description": " Farmi building",
+            "members": [
+                {
+                    "user": {
+                        "fullName": "Lnd",
+                        "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
+                    }
+                },
+                {
+                    "user": {
+                        "fullName": "X T2 Fate",
+                        "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
+                    }
+                },
+                {
+                    "user": {
+                        "fullName": "T. K.D",
+                        "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+                    }
+                }
+            ],
+            "created_at": "2020-03-26T14:55:46.904Z",
+            "updated_at": "2020-03-26T14:55:46.904Z"
         }
     ]
 }
@@ -360,77 +410,8 @@ id : note_id
 - Data response
 ```json
 {
-    "note": {
-        "transactions": [
-            "5e76f72af770e3334cb3b04b",
-            "5e76f784f770e3334cb3b04f",
-            "5e76fbb4f770e3334cb3b059",
-            "5e76fcf9f770e3334cb3b065",
-            "5e76fe71754a4a1138e40550"
-        ],
-        "status": "COMPLETED",
-        "totalCashIn": 0,
-        "totalCashOut": 5400000,
-        "remainAmount": 0,
-        "_id": "5e76f370869afd24f4864528",
-        "name": "Anh em cay chuoi update",
-        "description": "Update, them thang ml Hung android",
-        "members": [
-            {
-                "isLeft": false,
-                "totalPayment": 1000000,
-                "totalRemain": 4400000,
-                "_id": "5e76fc6ff770e3334cb3b05d",
-                "user": {
-                    "_id": "5e6e2577b51d5900043b05d3",
-                    "fullName": "T. K.D",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-                }
-            },
-            {
-                "isLeft": false,
-                "totalPayment": 1800000,
-                "totalRemain": -1800000,
-                "_id": "5e76fc6ff770e3334cb3b05e",
-                "user": {
-                    "_id": "5e6e63d5b0cf180004c05d32",
-                    "fullName": "Lnd",
-                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
-                }
-            },
-            {
-                "isLeft": false,
-                "totalPayment": 1800000,
-                "totalRemain": -1800000,
-                "_id": "5e76fc6ff770e3334cb3b05f",
-                "user": {
-                    "_id": "5e6f25bdc7f09f00040e8558",
-                    "fullName": "X T2 Fate",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
-                }
-            },
-            {
-                "isLeft": false,
-                "totalPayment": 800000,
-                "totalRemain": -800000,
-                "_id": "5e76fc6ff770e3334cb3b060",
-                "user": {
-                    "_id": "5e721ed04b4c1b00049b7ffd",
-                    "username": "HungVP1",
-                    "fullName": "Vu Phi Hung"
-                }
-            }
-        ],
-        "admin": {
-            "_id": "5e6e2577b51d5900043b05d3",
-            "fullName": "T. K.D",
-            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-        },
-        "createdBy": "5e6e2577b51d5900043b05d3",
-        "created_at": "2020-03-22T05:11:12.651Z",
-        "updated_at": "2020-03-22T05:59:36.406Z",
-        "__v": 5
-    }
+    "note": "5e7cc2722f0fc8392051e757",
+    "status": "OPENING"
 }
 ```
 **with each member:**
