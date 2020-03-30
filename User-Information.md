@@ -13,7 +13,7 @@ https://moneyxiaolin.herokuapp.com/users/update
 {
     "data": {
     	"fullName": "Danh Danh Le",
-    	"birthDay": "13/06/1994",
+    	"birthday": "13/06/1994",
     	"gender": "MALE",
     	"email": "tdanh1@gmail.com",
     	"phoneNumber": "0963231125",
@@ -49,7 +49,7 @@ https://moneyxiaolin.herokuapp.com/users/update
         "created_at": "2020-03-15T13:12:55.990Z",
         "updated_at": "2020-03-15T13:28:25.919Z",
         "__v": 3,
-        "birthDay": "13/06/1994",
+        "birthday": "13/06/1994",
         "email": "tdanh1@gmail.com",
         "gender": "MALE",
         "phoneNumber": "0963231125"
