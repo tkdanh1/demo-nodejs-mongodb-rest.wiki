@@ -27,32 +27,24 @@ https://moneyxiaolin.herokuapp.com/users/update
 {
     "status": "ok",
     "data": {
-        "_id": "5e6e29d7b205fa1ae46f09f0",
-        "username": "ahihi01",
-        "fullName": "Danh Danh Le",
-        "passwordHash": "$2a$08$SmhBtll4Y37bByaKc3Js4uq.3p1PNN.eRqT38sDmlVQe7rve1r9H6",
+        "notes": [],
+        "_id": "5e6b3e6383564121e7d8804b",
+        "username": "tkdanh1",
+        "fullName": "Danh 20cm",
+        "passwordHash": "$2a$08$xqjsEzytjb7jOhxY3lTHbuEGsxyHubmcDV6nhx5H0pvsIfc5ZOWmG",
         "type": "NORMAL",
         "tokens": [
             {
-                "_id": "5e6e29d8b205fa1ae46f09f1",
-                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
-            },
-            {
-                "_id": "5e6e2a73b205fa1ae46f09f2",
-                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
-            },
-            {
-                "_id": "5e6e2c57b205fa1ae46f09f3",
-                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
+                "_id": "5e709721b65d0c67c667ee07",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVlNmIzZTYzODM1NjQxMjFlN2Q4ODA0YiIsInVzZXJuYW1lIjoidGtkYW5oMSIsInBhc3N3b3JkSGFzaCI6IiQyYSQwOCR4cWpzRXp5dGpiN2pPaHhZM2xUSGJ1RUdzeHlIdWJtY0RWNm5oeDVIMHB2c0lmYzVaT1dtRyIsImlhdCI6MTU4NDQzNzAyNX0.GXcJKrNiLQE2aJa02hqaDQfANnfIlSkTlkImq-IxII0"
             }
         ],
-        "created_at": "2020-03-15T13:12:55.990Z",
-        "updated_at": "2020-03-15T13:28:25.919Z",
-        "__v": 3,
-        "birthday": "13/06/1994",
-        "email": "tdanh1@gmail.com",
-        "gender": "MALE",
-        "phoneNumber": "0963231125"
+        "created_at": "2020-03-13T08:03:47.433Z",
+        "updated_at": "2020-03-30T06:07:52.935Z",
+        "__v": 14,
+        "email": "danhln@gnt.com.vn",
+        "birthday": "1994-06-12T17:00:00.000Z",
+        "friends": []
     }
 }
 ```
