@@ -13,7 +13,7 @@ https://moneyxiaolin.herokuapp.com/users/update
 {
     "data": {
     	"fullName": "Danh Danh Le",
-    	"birthday": "13/06/1994",
+    	"birthday": "yyyy/mm/dd",
     	"gender": "MALE",
     	"email": "tdanh1@gmail.com",
     	"phoneNumber": "0963231125",
