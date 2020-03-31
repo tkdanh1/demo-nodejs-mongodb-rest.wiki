@@ -25,7 +25,7 @@ https://moneyxiaolin.herokuapp.com/users/update
 - Response:
 ```json
 {
-    "status": "ok",
+    
     "data": {
         "notes": [],
         "_id": "5e6b3e6383564121e7d8804b",
