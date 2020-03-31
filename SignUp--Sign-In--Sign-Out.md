@@ -117,7 +117,7 @@ https://moneyxiaolin.herokuapp.com/users/signUp
 - Reponse:
 ```json
 {
-    "status": "ok",
+
     "user": {
         "_id": "5e6e29d7b205fa1ae46f09f0",
         "username": "ahihi01",
@@ -158,7 +158,7 @@ https://moneyxiaolin.herokuapp.com/users/signIn
 - Reponse:
 ```json
 {
-    "status": "ok",
+    
     "newUser": {
         "_id": "5e6e29d7b205fa1ae46f09f0",
         "username": "ahihi01",
