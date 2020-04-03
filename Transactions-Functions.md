@@ -56,10 +56,10 @@
             "5e6f25bdc7f09f00040e8558",
             "5e6e2577b51d5900043b05d3"
         ],
-        "remainAmount": 0,
+        "remainAmount": 3000000,
         "status": "CREATED",
         "deleted": false,
-        "_id": "5e87558df461f4175c55938b",
+        "_id": "5e876874dc9a5031bc8abdce",
         "note": "5e7cc2722f0fc8392051e757",
         "type": "OUT",
         "title": "Làm từ thiện vì gái",
@@ -74,79 +74,10 @@
             "fullName": "T. K.D",
             "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
         },
-        "created_at": "2020-04-03T15:26:05.432Z",
-        "updated_at": "2020-04-03T15:26:05.432Z",
+        "created_at": "2020-04-03T16:46:44.101Z",
+        "updated_at": "2020-04-03T16:46:44.101Z",
         "__v": 0
-    },
-    "trackings": [
-        {
-            "payment": 1000000,
-            "remain": -1000000,
-            "deleted": false,
-            "_id": "5e87558df461f4175c55938c",
-            "user": {
-                "_id": "5e721ed04b4c1b00049b7ffd",
-                "fullName": "Vu Phi Hung"
-            },
-            "note": "5e7cc2722f0fc8392051e757",
-            "trans": "5e87558df461f4175c55938b",
-            "type": "DEBT",
-            "__v": 0,
-            "created_at": "2020-04-03T15:26:05.492Z",
-            "updated_at": "2020-04-03T15:26:05.492Z"
-        },
-        {
-            "payment": 1000000,
-            "remain": -1000000,
-            "deleted": false,
-            "_id": "5e87558df461f4175c55938d",
-            "user": {
-                "_id": "5e6e63d5b0cf180004c05d32",
-                "fullName": "Lnd",
-                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
-            },
-            "note": "5e7cc2722f0fc8392051e757",
-            "trans": "5e87558df461f4175c55938b",
-            "type": "DEBT",
-            "__v": 0,
-            "created_at": "2020-04-03T15:26:05.493Z",
-            "updated_at": "2020-04-03T15:26:05.493Z"
-        },
-        {
-            "payment": 1000000,
-            "remain": -1000000,
-            "deleted": false,
-            "_id": "5e87558df461f4175c55938e",
-            "user": {
-                "_id": "5e6f25bdc7f09f00040e8558",
-                "fullName": "X T2 Fate",
-                "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
-            },
-            "note": "5e7cc2722f0fc8392051e757",
-            "trans": "5e87558df461f4175c55938b",
-            "type": "DEBT",
-            "__v": 0,
-            "created_at": "2020-04-03T15:26:05.493Z",
-            "updated_at": "2020-04-03T15:26:05.493Z"
-        },
-        {
-            "payment": 0,
-            "remain": 3000000,
-            "deleted": false,
-            "_id": "5e87558df461f4175c55938f",
-            "user": {
-                "_id": "5e6e2577b51d5900043b05d3",
-                "fullName": "T. K.D",
-                "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-            },
-            "note": "5e7cc2722f0fc8392051e757",
-            "trans": "5e87558df461f4175c55938b",
-            "type": "CASHBACK",
-            "__v": 0,
-            "created_at": "2020-04-03T15:26:05.493Z",
-            "updated_at": "2020-04-03T15:26:05.493Z"
-        }
-    ]
+    }
 }
 ```
 
