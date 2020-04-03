@@ -360,6 +360,7 @@
     ],
     "userRemainAmount": 3300000,// tiền thừa/ thiếu
     "userPaymentAmount": 500000, // tiền đã chi tiêu của user
+    "userPaidAmount": 3800000, // số tiền user đã bỏ ra 
     "totalPayment": 3800000 // tổng chi tiêu của sổ (tất cả user)
 }
 ```
