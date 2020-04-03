@@ -49,50 +49,104 @@
 ```json
 {
     "trans": {
-        "value": 800000,
+        "value": 3000000,
         "users": [
-            {
-                "_id": "5e6b45818be76e28651e7e6f",
-                "fullName": "Lnd",
-                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
+            "5e721ed04b4c1b00049b7ffd",
+            "5e6e63d5b0cf180004c05d32",
+            "5e6f25bdc7f09f00040e8558",
+            "5e6e2577b51d5900043b05d3"
+        ],
+        "remainAmount": 0,
+        "status": "CREATED",
+        "deleted": false,
+        "_id": "5e87558df461f4175c55938b",
+        "note": "5e7cc2722f0fc8392051e757",
+        "type": "OUT",
+        "title": "Làm từ thiện vì gái",
+        "description": "Giúp đỡ những e gái cô đơn",
+        "payer": {
+            "_id": "5e6e2577b51d5900043b05d3",
+            "fullName": "T. K.D",
+            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+        },
+        "createdBy": {
+            "_id": "5e6e2577b51d5900043b05d3",
+            "fullName": "T. K.D",
+            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+        },
+        "created_at": "2020-04-03T15:26:05.432Z",
+        "updated_at": "2020-04-03T15:26:05.432Z",
+        "__v": 0
+    },
+    "trackings": [
+        {
+            "payment": 1000000,
+            "remain": -1000000,
+            "deleted": false,
+            "_id": "5e87558df461f4175c55938c",
+            "user": {
+                "_id": "5e721ed04b4c1b00049b7ffd",
+                "fullName": "Vu Phi Hung"
             },
-            {
-                "_id": "5e6b4618746f5d28e8823253",
+            "note": "5e7cc2722f0fc8392051e757",
+            "trans": "5e87558df461f4175c55938b",
+            "type": "DEBT",
+            "__v": 0,
+            "created_at": "2020-04-03T15:26:05.492Z",
+            "updated_at": "2020-04-03T15:26:05.492Z"
+        },
+        {
+            "payment": 1000000,
+            "remain": -1000000,
+            "deleted": false,
+            "_id": "5e87558df461f4175c55938d",
+            "user": {
+                "_id": "5e6e63d5b0cf180004c05d32",
+                "fullName": "Lnd",
+                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
+            },
+            "note": "5e7cc2722f0fc8392051e757",
+            "trans": "5e87558df461f4175c55938b",
+            "type": "DEBT",
+            "__v": 0,
+            "created_at": "2020-04-03T15:26:05.493Z",
+            "updated_at": "2020-04-03T15:26:05.493Z"
+        },
+        {
+            "payment": 1000000,
+            "remain": -1000000,
+            "deleted": false,
+            "_id": "5e87558df461f4175c55938e",
+            "user": {
+                "_id": "5e6f25bdc7f09f00040e8558",
+                "fullName": "X T2 Fate",
+                "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
+            },
+            "note": "5e7cc2722f0fc8392051e757",
+            "trans": "5e87558df461f4175c55938b",
+            "type": "DEBT",
+            "__v": 0,
+            "created_at": "2020-04-03T15:26:05.493Z",
+            "updated_at": "2020-04-03T15:26:05.493Z"
+        },
+        {
+            "payment": 0,
+            "remain": 3000000,
+            "deleted": false,
+            "_id": "5e87558df461f4175c55938f",
+            "user": {
+                "_id": "5e6e2577b51d5900043b05d3",
                 "fullName": "T. K.D",
                 "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
             },
-            {
-                "_id": "5e71f1c5ac866115f4544217",
-                "username": "tkdanh2",
-                "fullName": "Danh Danh"
-            },
-            {
-                "_id": "5e6b3e6383564121e7d8804b",
-                "username": "tkdanh1",
-                "fullName": "Le danh"
-            }
-        ],
-        "status": "CREATED",
-        "deleted": false,
-        "_id": "5e7c4f4ea22a4c02dcb8527c",
-        "note": "5e7c1b9786e56f4ec1c20323",
-        "type": "OUT",
-        "title": "Matxa yoni",
-        "description": "mat xa tai 285 CMT8",
-        "payer": {
-            "_id": "5e6b3e6383564121e7d8804b",
-            "username": "tkdanh1",
-            "fullName": "Le danh"
-        },
-        "createdBy": {
-            "_id": "5e6b3e6383564121e7d8804b",
-            "username": "tkdanh1",
-            "fullName": "Le danh"
-        },
-        "created_at": "2020-03-26T06:44:30.441Z",
-        "updated_at": "2020-03-26T06:44:30.441Z",
-        "__v": 0
-    }
+            "note": "5e7cc2722f0fc8392051e757",
+            "trans": "5e87558df461f4175c55938b",
+            "type": "CASHBACK",
+            "__v": 0,
+            "created_at": "2020-04-03T15:26:05.493Z",
+            "updated_at": "2020-04-03T15:26:05.493Z"
+        }
+    ]
 }
 ```
 
