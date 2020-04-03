@@ -51,15 +51,30 @@
     "trans": {
         "value": 3000000,
         "users": [
-            "5e721ed04b4c1b00049b7ffd",
-            "5e6e63d5b0cf180004c05d32",
-            "5e6f25bdc7f09f00040e8558",
-            "5e6e2577b51d5900043b05d3"
+            {
+                "_id": "5e721ed04b4c1b00049b7ffd",
+                "fullName": "Vu Phi Hung"
+            },
+            {
+                "_id": "5e6e63d5b0cf180004c05d32",
+                "fullName": "Lnd",
+                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
+            },
+            {
+                "_id": "5e6f25bdc7f09f00040e8558",
+                "fullName": "X T2 Fate",
+                "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
+            },
+            {
+                "_id": "5e6e2577b51d5900043b05d3",
+                "fullName": "T. K.D",
+                "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+            }
         ],
         "remainAmount": 3000000,
         "status": "CREATED",
         "deleted": false,
-        "_id": "5e876874dc9a5031bc8abdce",
+        "_id": "5e876a2d2e2fb4359c07da76",
         "note": "5e7cc2722f0fc8392051e757",
         "type": "OUT",
         "title": "Làm từ thiện vì gái",
@@ -74,8 +89,8 @@
             "fullName": "T. K.D",
             "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
         },
-        "created_at": "2020-04-03T16:46:44.101Z",
-        "updated_at": "2020-04-03T16:46:44.101Z",
+        "created_at": "2020-04-03T16:54:05.618Z",
+        "updated_at": "2020-04-03T16:54:05.618Z",
         "__v": 0
     }
 }
