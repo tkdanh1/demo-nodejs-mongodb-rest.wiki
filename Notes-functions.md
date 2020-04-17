@@ -1,4 +1,5 @@
 # 1. Add new Note
+- Design:
 - Path: 
 https://moneyxiaolin.herokuapp.com/notes/add
 - Method : **POST**
@@ -87,6 +88,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
 
 ## 2.1. By user logging in
 
+- Design: https://zpl.io/agdR16N
 - Path: https://moneyxiaolin.herokuapp.com/notes/me
 - Method : **GET**
 - Header: 
@@ -192,6 +194,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
 }
 ```
 ## 2.2. By ID note
+- Design: https://zpl.io/bl00jL5
 - Path: https://moneyxiaolin.herokuapp.com/notes/id/5e76f370869afd24f4864528
 - Method : **GET**
 - Header: 
