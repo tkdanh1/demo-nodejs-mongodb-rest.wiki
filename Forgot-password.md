@@ -1,4 +1,4 @@
-VERIFY CODE has 6 digits
+**VERIFY CODE has 6 digits**
 # 1. Input email address to get verify code:
 * Path: https://moneyxiaolin.herokuapp.com/users/forgotPassword
 * Method: POST
