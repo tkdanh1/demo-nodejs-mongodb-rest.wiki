@@ -39,7 +39,7 @@
 
 If verify true => continue next step
 # 3. Reset password
-* Path: https://moneyxiaolin.herokuapp.com/users/verifyForgotPasswordCode
+* Path: https://moneyxiaolin.herokuapp.com/users/resetPassword
 * Method: POST
 * Data body: 
 ```json
