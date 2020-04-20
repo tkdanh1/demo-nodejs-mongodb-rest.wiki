@@ -19,6 +19,6 @@
 }
 ```
 
-If verified = true, check inbox mail to get new password.
-New password is a String number with 8 digits
+* If verified = true, check inbox mail to get new password.
+* New password is a String number with 8 digits
 
