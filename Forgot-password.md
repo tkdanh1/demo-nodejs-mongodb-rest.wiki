@@ -1,6 +1,6 @@
 
 # 1. Input email address to get verify code:
-**NOTE: VERIFY CODE has 6 digits**
+
 * Path: https://moneyxiaolin.herokuapp.com/users/forgotPassword
 * Method: POST
 * Data body: 
