@@ -1,5 +1,5 @@
 
-# 1. Input email address to get verify code:
+# 1. Input email address to get new password
 
 * Path: https://moneyxiaolin.herokuapp.com/users/forgotPassword
 * Method: POST
