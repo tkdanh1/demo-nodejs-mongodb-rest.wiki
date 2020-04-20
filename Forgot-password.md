@@ -19,7 +19,8 @@
 }
 ```
 
-# 2. Verify code: will send to email, check inbox mail to get verify code
+# 2. Verify code:
+* Verify code  will send to email, user check inbox mail to get verify code
 * Path: https://moneyxiaolin.herokuapp.com/users/verifyForgotPasswordCode
 * Method: POST
 * Data body: 
