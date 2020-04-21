@@ -394,7 +394,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
 }
 ```
 # 4. Change Note's status: COMPLETED/ CLOSED
-
+Example for Close note / Delete note
 - Path: https://moneyxiaolin.herokuapp.com/notes/changeStatus
 - Method : **PUT**
 - Header: 
@@ -407,13 +407,13 @@ id : note_id
 ```json
 {
 	"id": "5e76f370869afd24f4864528",
-	"status": "COMPLETED"
+	"status": "CLOSED"
 }
 ```
 - Data response
 ```json
 {
-    "status": "OPENING"
+    "status": "CLOSED"
 }
 ```
 **with each member:**
