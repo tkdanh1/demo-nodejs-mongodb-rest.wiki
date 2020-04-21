@@ -287,30 +287,30 @@ https://moneyxiaolin.herokuapp.com/notes/add
 
 ```json
 {
-	"id": "5e76f370869afd24f4864528",
+	"id": "5e9f25d89e243f62d7c0f9d8",
 	"data" : {
 		"name": "Anh em cay chuoi update",
 		"description": "Update, them thang ml Hung android",
 		"members": [
     		{ 
-    			"user": "5e6e2577b51d5900043b05d3",
-    			"totalPayment": 1000000,
-                        "totalRemain": 2000000
+    			"user": "5e9efe1cbc61981543cee369",
+    			"isLeft": false,
+    			"isNewMember":false
     		},
     		{ 
-    			"user": "5e6e63d5b0cf180004c05d32",
-    			"totalPayment": 1000000,
-                        "totalRemain": -1000000
+    			"user": "5e9efe05bc61981543cee365",
+    			"isLeft": false,
+    			"isNewMember":false
     		},
     		{
-    			"user": "5e6f25bdc7f09f00040e8558",
-    			"totalPayment": 1000000,
-                        "totalRemain": -1000000
+    			"user": "5e9efdffbc61981543cee363",
+    			"isLeft": true,
+    			"isNewMember":false
     		},
     		{
-    			"user": "5e721ed04b4c1b00049b7ffd", // this is new user has just added to the Note,
-    			"totalPayment": 0, // so totalPaymen = 0
-                        "totalRemain": 0 // and totalRemain = 0
+    			"user": "5e9efe0fbc61981543cee367",
+    			"isLeft": false,
+    			"isNewMember": true
     		}
     	],
 		"status": "OPENING",
@@ -323,73 +323,52 @@ https://moneyxiaolin.herokuapp.com/notes/add
 ```json
 {
     "note": {
-        "transactions": [
-            "5e76f72af770e3334cb3b04b",
-            "5e76f784f770e3334cb3b04f",
-            "5e76fbb4f770e3334cb3b059"
-        ],
         "status": "OPENING",
         "totalCashIn": 0,
-        "totalCashOut": 3000000,
-        "remainAmount": 0,
-        "_id": "5e76f370869afd24f4864528",
-        "name": "Anh em cay chuoi update",
-        "description": "Update, them thang ml Hung android",
+        "totalCashOut": 600000,
+        "totalRemain": 0,
+        "_id": "5e9f25d89e243f62d7c0f9d8",
+        "name": "Farmi team",
+        "description": " ae cc ",
         "members": [
             {
                 "isLeft": false,
-                "totalPayment": 1000000,
-                "totalRemain": 2000000,
-                "_id": "5e76fc6ff770e3334cb3b05d",
-                "user": {
-                    "_id": "5e6e2577b51d5900043b05d3",
-                    "fullName": "T. K.D",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-                }
-            },
-            {
-                "isLeft": false,
-                "totalPayment": 1000000,
-                "totalRemain": -1000000,
-                "_id": "5e76fc6ff770e3334cb3b05e",
-                "user": {
-                    "_id": "5e6e63d5b0cf180004c05d32",
-                    "fullName": "Lnd",
-                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
-                }
-            },
-            {
-                "isLeft": false,
-                "totalPayment": 1000000,
-                "totalRemain": -1000000,
-                "_id": "5e76fc6ff770e3334cb3b05f",
-                "user": {
-                    "_id": "5e6f25bdc7f09f00040e8558",
-                    "fullName": "X T2 Fate",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
-                }
+                "totalPayment": 0,
+                "totalRemain": 0,
+                "deleted": false,
+                "_id": "5e9f2ec28bfcaa6d1355df4f",
+                "user": "5e9efe1cbc61981543cee369"
             },
             {
                 "isLeft": false,
                 "totalPayment": 0,
                 "totalRemain": 0,
-                "_id": "5e76fc6ff770e3334cb3b060",
-                "user": {
-                    "_id": "5e721ed04b4c1b00049b7ffd",
-                    "username": "HungVP1",
-                    "fullName": "Vu Phi Hung"
-                }
+                "deleted": false,
+                "_id": "5e9f2ec28bfcaa6d1355df50",
+                "user": "5e9efe05bc61981543cee365"
+            },
+            {
+                "isLeft": true,
+                "totalPayment": 0,
+                "totalRemain": 0,
+                "deleted": false,
+                "_id": "5e9f2ec28bfcaa6d1355df51",
+                "user": "5e9efdffbc61981543cee363"
+            },
+            {
+                "isLeft": false,
+                "totalPayment": 0,
+                "totalRemain": 0,
+                "deleted": false,
+                "_id": "5e9f2ec28bfcaa6d1355df52",
+                "user": "5e9efe0fbc61981543cee367"
             }
         ],
-        "admin": {
-            "_id": "5e6e2577b51d5900043b05d3",
-            "fullName": "T. K.D",
-            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-        },
-        "createdBy": "5e6e2577b51d5900043b05d3",
-        "created_at": "2020-03-22T05:11:12.651Z",
-        "updated_at": "2020-03-22T05:49:35.874Z",
-        "__v": 3
+        "createdBy": "5e9efe1cbc61981543cee369",
+        "admin": "5e9efe1cbc61981543cee369",
+        "created_at": "2020-04-21T16:56:56.847Z",
+        "updated_at": "2020-04-21T16:57:20.254Z",
+        "__v": 0
     }
 }
 ```
