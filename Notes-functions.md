@@ -393,7 +393,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
     }
 }
 ```
-# 4. Change Note's status: Complete / Re-open Note
+# 4. Change Note's status: COMPLETED/ CLOSED
 
 - Path: https://moneyxiaolin.herokuapp.com/notes/changeStatus
 - Method : **PUT**
@@ -413,7 +413,6 @@ id : note_id
 - Data response
 ```json
 {
-    "note": "5e7cc2722f0fc8392051e757",
     "status": "OPENING"
 }
 ```
