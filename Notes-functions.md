@@ -401,7 +401,7 @@ Example for Close note / Delete note
 + **Content-type: application/json**
 + **Money-Xiaolin-Auth: token_here....**
 
-** Status: COMPLETED / OPENING 
+** Status: COMPLETED / OPENING / CLOSED
 - Body: type json
 id : note_id
 ```json
