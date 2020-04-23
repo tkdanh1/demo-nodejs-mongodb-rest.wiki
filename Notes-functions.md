@@ -395,6 +395,93 @@ id : note_id
     "status": "CLOSED"
 }
 ```
-**with each member:**
-- totalPayment: total payment in all transactions
-- totalRemain: total remain amount: If it is negative, member have to pay more. If it is possitive, member will receive amount from others members who has negative amount.
+# 5. Share Money and Complete Note
+* Path https://moneyxiaolin.herokuapp.com/notes/shareMoney/5e9f25d89e243f62d7c0f9d8 // this is noteId
+* Request param: noteId (example: 5e9f25d89e243f62d7c0f9d8)
+* Method GET
+* Authentication required
+* Response:
+```json
+{
+    "note": {
+        "status": "COMPLETED",
+        "totalCashIn": 0,
+        "totalCashOut": 600000,
+        "totalRemain": 0,
+        "_id": "5e9f25d89e243f62d7c0f9d8",
+        "name": "Farmi team",
+        "description": " ae cc ",
+        "createdBy": "5e9efe1cbc61981543cee369",
+        "admin": "5e9efe1cbc61981543cee369",
+        "created_at": "2020-04-21T16:56:56.847Z",
+        "updated_at": "2020-04-23T07:32:27.379Z"
+    },
+    "members": [
+        {
+            "isLeft": false,
+            "userRemainAmount": 400000,
+            "userPaymentAmount": 200000,
+            "userPaidAmount": 600000,
+            "deleted": false,
+            "_id": "5e9f25d89e243f62d7c0f9dc",
+            "note": "5e9f25d89e243f62d7c0f9d8",
+            "user": {
+                "_id": "5e9efe1cbc61981543cee369",
+                "fullName": "Lnd",
+                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
+            },
+            "created_at": "2020-04-21T16:56:56.872Z",
+            "updated_at": "2020-04-23T07:32:27.403Z",
+            "__v": 0
+        },
+        {
+            "isLeft": false,
+            "userRemainAmount": -200000,
+            "userPaymentAmount": 200000,
+            "userPaidAmount": 0,
+            "deleted": false,
+            "_id": "5e9f25d89e243f62d7c0f9dd",
+            "note": "5e9f25d89e243f62d7c0f9d8",
+            "user": {
+                "_id": "5e9efe05bc61981543cee365",
+                "fullName": "danh 1"
+            },
+            "created_at": "2020-04-21T16:56:56.872Z",
+            "updated_at": "2020-04-23T07:32:27.408Z",
+            "__v": 0
+        },
+        {
+            "isLeft": false,
+            "userRemainAmount": -200000,
+            "userPaymentAmount": 200000,
+            "userPaidAmount": 0,
+            "deleted": false,
+            "_id": "5e9f25d89e243f62d7c0f9de",
+            "note": "5e9f25d89e243f62d7c0f9d8",
+            "user": {
+                "_id": "5e9efdffbc61981543cee363",
+                "fullName": "danh 2"
+            },
+            "created_at": "2020-04-21T16:56:56.872Z",
+            "updated_at": "2020-04-23T07:32:27.411Z",
+            "__v": 0
+        },
+        {
+            "isLeft": false,
+            "userRemainAmount": 0,
+            "userPaymentAmount": 0,
+            "userPaidAmount": 0,
+            "deleted": false,
+            "_id": "5e9f2ec28bfcaa6d1355df4e",
+            "note": "5e9f25d89e243f62d7c0f9d8",
+            "user": {
+                "_id": "5e9efe0fbc61981543cee367",
+                "fullName": "danh 3"
+            },
+            "created_at": "2020-04-21T17:34:58.292Z",
+            "updated_at": "2020-04-21T17:34:58.292Z",
+            "__v": 0
+        }
+    ]
+}
+```
