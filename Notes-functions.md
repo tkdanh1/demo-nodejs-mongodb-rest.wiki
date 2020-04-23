@@ -203,77 +203,94 @@ https://moneyxiaolin.herokuapp.com/notes/add
 - Data response:
 ```json
 {
-    "notes": {
-        "transactions": [
-            {
-                "value": 1500000,
-                "_id": "5e76f72af770e3334cb3b04b",
-                "type": "OUT",
-                "title": "Cafe vong sung suong"
-            },
-            {
-                "value": 3000000,
-                "_id": "5e76f784f770e3334cb3b04f",
-                "type": "OUT",
-                "title": "Mat xa yoni"
-            }
-        ],
-        "status": "OPENING",
+    "note": {
+        "status": "COMPLETED",
         "totalCashIn": 0,
-        "totalCashOut": 4500000,
-        "remainAmount": 0,
-        "_id": "5e76f370869afd24f4864528",
-        "name": "Team building",
-        "description": " Farmi building",
-        "members": [
-            {
-                "isLeft": false,
-                "totalPayment": 1500000,
-                "totalRemain": 3000000,
-                "_id": "5e76f370869afd24f4864529",
-                "user": {
-                    "_id": "5e6e2577b51d5900043b05d3",
-                    "fullName": "T. K.D",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-                }
-            },
-            {
-                "isLeft": false,
-                "totalPayment": 1500000,
-                "totalRemain": -1500000,
-                "_id": "5e76f370869afd24f486452a",
-                "user": {
-                    "_id": "5e6e63d5b0cf180004c05d32",
-                    "fullName": "Lnd",
-                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
-                }
-            },
-            {
-                "isLeft": false,
-                "totalPayment": 1500000,
-                "totalRemain": -1500000,
-                "_id": "5e76f370869afd24f486452b",
-                "user": {
-                    "_id": "5e6f25bdc7f09f00040e8558",
-                    "fullName": "X T2 Fate",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
-                }
-            }
-        ],
-        "admin": {
-            "_id": "5e6e2577b51d5900043b05d3",
-            "fullName": "T. K.D",
-            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-        },
+        "totalCashOut": 600000,
+        "totalRemain": 0,
+        "_id": "5e9f25d89e243f62d7c0f9d8",
+        "name": "Farmi team",
+        "description": " ae cc ",
         "createdBy": {
-            "_id": "5e6e2577b51d5900043b05d3",
-            "fullName": "T. K.D",
-            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+            "_id": "5e9efe1cbc61981543cee369",
+            "fullName": "Lnd",
+            "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
         },
-        "created_at": "2020-03-22T05:11:12.651Z",
-        "updated_at": "2020-03-22T05:28:36.462Z",
-        "__v": 2
-    }
+        "admin": {
+            "_id": "5e9efe1cbc61981543cee369",
+            "fullName": "Lnd",
+            "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
+        },
+        "created_at": "2020-04-21T16:56:56.847Z",
+        "updated_at": "2020-04-23T07:32:27.379Z"
+    },
+    "members": [
+        {
+            "isLeft": false,
+            "userRemainAmount": 400000,
+            "userPaymentAmount": 200000,
+            "userPaidAmount": 600000,
+            "deleted": false,
+            "_id": "5e9f25d89e243f62d7c0f9dc",
+            "note": "5e9f25d89e243f62d7c0f9d8",
+            "user": {
+                "_id": "5e9efe1cbc61981543cee369",
+                "fullName": "Lnd",
+                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
+            },
+            "created_at": "2020-04-21T16:56:56.872Z",
+            "updated_at": "2020-04-23T07:32:27.403Z",
+            "__v": 0
+        },
+        {
+            "isLeft": false,
+            "userRemainAmount": -200000,
+            "userPaymentAmount": 200000,
+            "userPaidAmount": 0,
+            "deleted": false,
+            "_id": "5e9f25d89e243f62d7c0f9dd",
+            "note": "5e9f25d89e243f62d7c0f9d8",
+            "user": {
+                "_id": "5e9efe05bc61981543cee365",
+                "fullName": "danh 1"
+            },
+            "created_at": "2020-04-21T16:56:56.872Z",
+            "updated_at": "2020-04-23T07:32:27.408Z",
+            "__v": 0
+        },
+        {
+            "isLeft": false,
+            "userRemainAmount": -200000,
+            "userPaymentAmount": 200000,
+            "userPaidAmount": 0,
+            "deleted": false,
+            "_id": "5e9f25d89e243f62d7c0f9de",
+            "note": "5e9f25d89e243f62d7c0f9d8",
+            "user": {
+                "_id": "5e9efdffbc61981543cee363",
+                "fullName": "danh 2"
+            },
+            "created_at": "2020-04-21T16:56:56.872Z",
+            "updated_at": "2020-04-23T07:32:27.411Z",
+            "__v": 0
+        },
+        {
+            "isLeft": false,
+            "userRemainAmount": 0,
+            "userPaymentAmount": 0,
+            "userPaidAmount": 0,
+            "deleted": false,
+            "_id": "5e9f2ec28bfcaa6d1355df4e",
+            "note": "5e9f25d89e243f62d7c0f9d8",
+            "user": {
+                "_id": "5e9efe0fbc61981543cee367",
+                "fullName": "danh 3"
+            },
+            "created_at": "2020-04-21T17:34:58.292Z",
+            "updated_at": "2020-04-21T17:34:58.292Z",
+            "__v": 0
+        }
+    ]
 }
 ```
 # 3. Update Note
