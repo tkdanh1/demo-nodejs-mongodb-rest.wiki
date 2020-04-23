@@ -400,4 +400,23 @@ Data response
     }
 }
 ```
+# 4. Delete transaction:
+- Path: https://moneyxiaolin.herokuapp.com/trans/delete/5e9f25f09e243f62d7c0f9df
+- Request param: transId
+- Required Authentication token
+- Method: DELETE
+- Data response:
+```json
+{
+    "trans": {
+        "_id": "5e9f25f09e243f62d7c0f9df",
+        "deleted": true,
+        "note": "5e9f25d89e243f62d7c0f9d8"
+    },
+    "userRemainAmount": 0,
+    "userPaymentAmount": 0,
+    "userPaidAmount": 0
+}
+```
+
 
