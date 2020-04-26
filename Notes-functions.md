@@ -157,7 +157,8 @@ https://moneyxiaolin.herokuapp.com/notes/add
             ],
             "name": "SO GI",
             "created_at": "2020-03-24T10:34:48.086Z",
-            "updated_at": "2020-03-24T10:34:48.086Z"
+            "updated_at": "2020-03-24T10:34:48.086Z",
+            "userRemainAmount": 400000
         },
         {
             "status": "OPENING",
@@ -188,7 +189,8 @@ https://moneyxiaolin.herokuapp.com/notes/add
                 }
             ],
             "created_at": "2020-03-26T14:55:46.904Z",
-            "updated_at": "2020-03-26T14:55:46.904Z"
+            "updated_at": "2020-03-26T14:55:46.904Z",
+            "userRemainAmount": 400000
         }
     ]
 }
