@@ -49,50 +49,49 @@
 ```json
 {
     "trans": {
-        "value": 3000000,
+        "value": 15000000,
         "users": [
             {
-                "_id": "5e721ed04b4c1b00049b7ffd",
-                "fullName": "Vu Phi Hung"
-            },
-            {
-                "_id": "5e6e63d5b0cf180004c05d32",
+                "_id": "5e6b45818be76e28651e7e6f",
                 "fullName": "Lnd",
-                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
+                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
             },
             {
-                "_id": "5e6f25bdc7f09f00040e8558",
-                "fullName": "X T2 Fate",
-                "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
-            },
-            {
-                "_id": "5e6e2577b51d5900043b05d3",
+                "_id": "5e6b4618746f5d28e8823253",
                 "fullName": "T. K.D",
                 "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+            },
+            {
+                "_id": "5e71f1c5ac866115f4544217",
+                "fullName": "Danh Danh"
             }
         ],
-        "remainAmount": 3000000,
+        "remainAmount": 10000000,
         "status": "CREATED",
         "deleted": false,
-        "_id": "5e876a2d2e2fb4359c07da76",
-        "note": "5e7cc2722f0fc8392051e757",
+        "_id": "5eb12a209162bf07f2eb8816",
+        "note": "5eb127fe8a07a405fb82b0f4",
         "type": "OUT",
-        "title": "Làm từ thiện vì gái",
-        "description": "Giúp đỡ những e gái cô đơn",
-        "payer": {
-            "_id": "5e6e2577b51d5900043b05d3",
-            "fullName": "T. K.D",
-            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-        },
+        "title": "Làm từ thiện",
+        "description": "Giúp đỡ những em gái co đơn zú to ",
         "createdBy": {
-            "_id": "5e6e2577b51d5900043b05d3",
-            "fullName": "T. K.D",
-            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+            "_id": "5e6b45818be76e28651e7e6f",
+            "fullName": "Lnd",
+            "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
         },
-        "created_at": "2020-04-03T16:54:05.618Z",
-        "updated_at": "2020-04-03T16:54:05.618Z",
+        "payer": {
+            "_id": "5e6b45818be76e28651e7e6f",
+            "fullName": "Lnd",
+            "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
+        },
+        "created_at": "2020-05-05T08:56:00.109Z",
+        "updated_at": "2020-05-05T08:56:00.109Z",
         "__v": 0
-    }
+    },
+    "userRemainAmount": 10000000,
+    "userPaymentAmount": 5000000,
+    "userPaidAmount": 15000000,
+    "totalCashOut": 15000000
 }
 ```
 
