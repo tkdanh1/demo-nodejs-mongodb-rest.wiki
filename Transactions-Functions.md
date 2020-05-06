@@ -352,51 +352,49 @@ Data response
 ```json
 {
     "trans": {
-        "value": 1500000,
+        "value": 17000000,
         "users": [
             {
-                "_id": "5e721ed04b4c1b00049b7ffd",
-                "username": "HungVP1",
-                "fullName": "Vu Phi Hung"
-            },
-            {
-                "_id": "5e6e63d5b0cf180004c05d32",
+                "_id": "5e6b45818be76e28651e7e6f",
                 "fullName": "Lnd",
-                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
+                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
             },
             {
-                "_id": "5e6f25bdc7f09f00040e8558",
-                "fullName": "X T2 Fate",
-                "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
-            },
-            {
-                "_id": "5e6e2577b51d5900043b05d3",
+                "_id": "5e6b4618746f5d28e8823253",
                 "fullName": "T. K.D",
                 "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+            },
+            {
+                "_id": "5e71f1c5ac866115f4544217",
+                "fullName": "Danh Danh"
             }
         ],
         "remainAmount": 0,
         "status": "CREATED",
         "deleted": false,
-        "_id": "5e7e06afb6032f05d48b09b2",
-        "note": "5e7cc2722f0fc8392051e757",
+        "_id": "5eb272ce9b626d02769a59bd",
+        "note": "5eb272c29b626d02769a59b6",
         "type": "OUT",
-        "title": "Update Cafe vong sung suong con ciu",
-        "description": "team building 3rd",
-        "payer": {
-            "_id": "5e6e2577b51d5900043b05d3",
-            "fullName": "T. K.D",
-            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-        },
+        "title": "Làm từ thiện",
+        "description": "Giúp đỡ những em gái co đơn zú to ",
         "createdBy": {
-            "_id": "5e6e2577b51d5900043b05d3",
-            "fullName": "T. K.D",
-            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+            "_id": "5e6b45818be76e28651e7e6f",
+            "fullName": "Lnd",
+            "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
         },
-        "created_at": "2020-03-27T13:59:11.437Z",
-        "updated_at": "2020-03-27T16:00:08.031Z",
+        "payer": {
+            "_id": "5e6b45818be76e28651e7e6f",
+            "fullName": "Lnd",
+            "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586680449&hash=AeTLoM3tlsK9NTyg"
+        },
+        "created_at": "2020-05-06T08:18:22.041Z",
+        "updated_at": "2020-05-06T08:20:16.897Z",
         "__v": 0
-    }
+    },
+    "userRemainAmount": 10000000,
+    "userPaymentAmount": 7000000,
+    "userPaidAmount": 17000000,
+    "totalCashOut": 17000000
 }
 ```
 # 4. Delete transaction:
