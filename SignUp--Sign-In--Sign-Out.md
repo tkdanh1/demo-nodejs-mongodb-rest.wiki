@@ -178,3 +178,50 @@ https://moneyxiaolin.herokuapp.com/users/signIn
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
 }
 ```
+
+# 5. Login with apple id:
+- Path: 
+https://moneyxiaolin.herokuapp.com/users/apple/verify
+- Method : POST
+- Header: 
+  Content-type: application/json
+
+- Body: type json
+
+```json
+{
+	
+	"data" : {
+		"userId": "apple_5eb7bc6908391615c54d636e",
+		"fullName": "danh le",
+		"email": "danhln@apple.com"
+		
+	}
+}
+``
+
+- Data response
+```json
+{
+    "user": {
+        "notes": [],
+        "_id": "5ebcc2e355f6ae4ac1d9342a",
+        "type": "APPLE",
+        "appleId": "apple_5eb7bc6908391615c54d636e",
+        "fullName": "danh le",
+        "email": "danhln@apple.com",
+        "tokens": [
+            
+            {
+                "_id": "5ebcc4908568a468bec8075f",
+                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVlYmNjMmUzNTVmNmFlNGFjMWQ5MzQyYSIsImlhdCI6MTU4OTQyOTM5Mn0.Wie0uMGDfBz80pYE-xsyfGbYeYyL4V3l3m9k6xOSYmY"
+            }
+        ],
+        "friends": [],
+        "created_at": "2020-05-14T04:02:43.802Z",
+        "updated_at": "2020-05-14T04:09:52.228Z",
+        "__v": 5
+    },
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVlYmNjMmUzNTVmNmFlNGFjMWQ5MzQyYSIsImlhdCI6MTU4OTQyOTM5Mn0.Wie0uMGDfBz80pYE-xsyfGbYeYyL4V3l3m9k6xOSYmY"
+}
+```
