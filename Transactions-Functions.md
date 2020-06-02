@@ -339,7 +339,7 @@
 				},
 				{
 					"user": "5e6f25bdc7f09f00040e8558",
-					"amount": 500000
+					"amount": 0 // Nếu user bị xóa khỏi giao dịch cũ thì vẫn giữ trog list và set amount = 0
 				}
 				
 			]
