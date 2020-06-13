@@ -416,4 +416,23 @@ Data response
 }
 ```
 
+# 5. Un-Delete transaction:
+- Path: https://moneyxiaolin.herokuapp.com/trans/undelete/5e9f25f09e243f62d7c0f9df
+- Request param: transId
+- Required Authentication token
+- Method: PUT
+- Data response:
+```json
+{
+    "trans": {
+        "_id": "5e9f25f09e243f62d7c0f9df",
+        "deleted": false,
+        "note": "5e9f25d89e243f62d7c0f9d8"
+    },
+    "userRemainAmount": 0,
+    "userPaymentAmount": 0,
+    "userPaidAmount": 0
+}
+```
+
 
