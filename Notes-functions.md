@@ -504,3 +504,27 @@ id : note_id
     ]
 }
 ```
+# 6. Change Note's Admin
+
+- Path: https://moneyxiaolin.herokuapp.com/notes/changeAdmin
+- Method : **PUT**
+- Header: 
++ **Content-type: application/json**
++ **Money-Xiaolin-Auth: token_here....**
+
+
+- Body: type json
+id : note_id
+```json
+{
+	"id":"5e9f25d89e243f62d7c0f9d8",
+	"admin": "5e9efdffbc61981543cee363"
+}
+```
+- Data response
+```json
+{
+    "noteId": "5e9f25d89e243f62d7c0f9d8",
+    "admin": "5e9efdffbc61981543cee363"
+}
+```
