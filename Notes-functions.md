@@ -587,3 +587,54 @@ id : note_id
     "__v": 1
 }
 ```
+
+# 7. User leave Note
+
+- Path: https://moneyxiaolin.herokuapp.com/notes/left
+- Method : **PUT**
+- Header: 
++ **Content-type: application/json**
++ **Money-Xiaolin-Auth: token_here....**
+
+
+- Body: type json
+id : note_id
+```json
+{
+	"id":"5e9f25d89e243f62d7c0f9d8" // note id
+}
+```
+- Data response
+```json
+{
+    "note": "5e9f25d89e243f62d7c0f9d8",
+    "user": "5e9efe05bc61981543cee365",
+    "isLeft": true
+}
+```
+
+# 8. Kick member Note's by Admin
+
+- Path: https://moneyxiaolin.herokuapp.com/notes/kick
+- Method : **PUT**
+- Header: 
++ **Content-type: application/json**
++ **Money-Xiaolin-Auth: token_here....**
+
+
+- Body: type json
+id : note_id
+```json
+{
+	"id":"5e9f25d89e243f62d7c0f9d8", // note id
+	"user": "5e9efdffbc61981543cee363"
+}
+```
+- Data response
+```json
+{
+    "note": "5e9f25d89e243f62d7c0f9d8",
+    "user": "5e9efdffbc61981543cee363",
+    "isLeft": true
+}
+```
