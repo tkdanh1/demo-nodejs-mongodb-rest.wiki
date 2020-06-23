@@ -331,9 +331,9 @@ https://moneyxiaolin.herokuapp.com/notes/add
     			"isLeft": false,
     			"isNewMember": true
     		}
-    	],
+    	        ],
 		"status": "OPENING",
-        "admin": "5e6e2577b51d5900043b05d3"
+                "admin": "5e6e2577b51d5900043b05d3"
 	}
 }
 ```
