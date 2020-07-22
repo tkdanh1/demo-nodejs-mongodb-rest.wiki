@@ -29,58 +29,39 @@ https://moneyxiaolin.herokuapp.com/notes/add
 ```json
 {
     "note": {
-        "transactions": [],
+        "name": "Bia om",
+        "description": " Om cc ",
+       "transactions": [],
+        "members": [
+            {
+                "user": {
+                    "id": "0a8bc243-92d9-4b96-91ec-6eea804f8250",
+                    "fullName": "Ahihi2"
+                },
+                "id": "09b8c529-1c19-401e-82e7-23cc7fb008b5",
+                "isLeft": false,
+                "userRemainAmount": 0
+            },
+            {
+                "user": {
+                    "id": "56d90765-c25f-492b-9db4-3bd877105764",
+                    "fullName": "Danh",
+                    "picture": "https://linkconheo.com"
+                },
+                "id": "b294cb5e-da3f-4b3b-9ce1-9ad7538bd497",
+                "isLeft": false,
+                "userRemainAmount": 0
+            }
+        ],
         "status": "OPENING",
+        "createdBy": "56d90765-c25f-492b-9db4-3bd877105764",
+        "admin": "56d90765-c25f-492b-9db4-3bd877105764",
         "totalCashIn": 0,
         "totalCashOut": 0,
         "totalRemain": 0,
-        "_id": "5e76de69fcfbb91a8482ec57", // this is noteID
-        "name": "Team building",
-        "description": " Farmi building",
-        "members": [
-            {
-                "isLeft": false, // if False: user is available in Note, if True, user has left Note
-                "totalPayment": 0,
-                "totalRemain": 0,
-                "_id": "5e76de69fcfbb91a8482ec58", // this is ID of item in members list
-                "user": {
-                    "_id": "5e6e2577b51d5900043b05d3", // this is UserID
-                    "fullName": "T. K.D",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-                }
-            },
-            {
-                "isLeft": false,
-                "totalPayment": 0,
-                "totalRemain": 0,
-                "_id": "5e76de69fcfbb91a8482ec59",
-                "user": {
-                    "_id": "5e6e63d5b0cf180004c05d32",
-                    "fullName": "Lnd",
-                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
-                }
-            },
-            {
-                "isLeft": false,
-                "totalPayment": 0,
-                "totalRemain": 0,
-                "_id": "5e76de69fcfbb91a8482ec5a",
-                "user": {
-                    "_id": "5e6f25bdc7f09f00040e8558",
-                    "fullName": "X T2 Fate",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
-                }
-            }
-        ],
-        "admin": {
-            "_id": "5e6e2577b51d5900043b05d3", // UserID of admin
-            "fullName": "T. K.D",
-            "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-        },
-        "createdBy": "5e6e2577b51d5900043b05d3",
-        "created_at": "2020-03-22T03:41:29.462Z",
-        "updated_at": "2020-03-22T03:41:29.462Z",
-        "__v": 0
+        "created_at": "2020-07-22T06:43:38.793Z",
+        "updated_at": "2020-07-22T06:43:38.793Z",
+        "id": "93a99df3-cf5d-4990-8b26-6c610a1a3675"
     }
 }
 ```
