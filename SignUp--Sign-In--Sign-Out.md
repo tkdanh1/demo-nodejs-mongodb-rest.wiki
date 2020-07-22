@@ -117,24 +117,21 @@ https://moneyxiaolin.herokuapp.com/users/signUp
 - Reponse:
 ```json
 {
-
     "user": {
-        "_id": "5e6e29d7b205fa1ae46f09f0",
-        "username": "ahihi01",
-        "fullName": "Tien",
-        "passwordHash": "$2a$08$SmhBtll4Y37bByaKc3Js4uq.3p1PNN.eRqT38sDmlVQe7rve1r9H6",
+        "username": "tkdanh1",
+        "fullName": "Ahihi1",
+        "email": "tkdanh1@gmail.com",
         "type": "NORMAL",
-        "tokens": [
-            {
-                "_id": "5e6e29d8b205fa1ae46f09f1",
-                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
-            }
-        ],
-        "created_at": "2020-03-15T13:12:55.990Z",
-        "updated_at": "2020-03-15T13:12:56.026Z",
-        "__v": 1
+        "totalSpentAmount": 0,
+        "totalLoanAmount": 0,
+        "notes": [],
+        "contacts": [],
+        "created_at": "2020-07-22T03:29:15.967Z",
+        "updated_at": "2020-07-22T03:29:15.967Z",
+        "deleted": false,
+        "id": "b061f293-a435-413b-bcc5-54192e01e5f1"
     },
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImIwNjFmMjkzLWE0MzUtNDEzYi1iY2M1LTU0MTkyZTAxZ....Y"
 }
 ```
 
