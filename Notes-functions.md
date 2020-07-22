@@ -31,16 +31,18 @@ https://moneyxiaolin.herokuapp.com/notes/add
     "note": {
         "name": "Bia om",
         "description": " Om cc ",
-       "transactions": [],
         "members": [
             {
                 "user": {
-                    "id": "0a8bc243-92d9-4b96-91ec-6eea804f8250",
-                    "fullName": "Ahihi2"
+                    "id": "8ec65b9c-8094-47f1-bcb3-62597d338a82",
+                    "fullName": "Ahihi3",
+                    "picture": ""
                 },
-                "id": "09b8c529-1c19-401e-82e7-23cc7fb008b5",
+                "id": "bdb9e022-7686-44fd-bd7f-08cf9c3f235d",
                 "isLeft": false,
-                "userRemainAmount": 0
+                "userRemainAmount": 0,
+                "userPaymentAmount": 0,
+                "userPaidAmount": 0
             },
             {
                 "user": {
@@ -48,20 +50,30 @@ https://moneyxiaolin.herokuapp.com/notes/add
                     "fullName": "Danh",
                     "picture": "https://linkconheo.com"
                 },
-                "id": "b294cb5e-da3f-4b3b-9ce1-9ad7538bd497",
+                "id": "b97f357c-da0d-4730-bc8b-54aa23066f35",
                 "isLeft": false,
-                "userRemainAmount": 0
+                "userRemainAmount": 0,
+                "userPaymentAmount": 0,
+                "userPaidAmount": 0
             }
         ],
         "status": "OPENING",
-        "createdBy": "56d90765-c25f-492b-9db4-3bd877105764",
-        "admin": "56d90765-c25f-492b-9db4-3bd877105764",
+        "createdBy": {
+            "id": "56d90765-c25f-492b-9db4-3bd877105764",
+            "fullName": "Danh",
+            "picture": "https://linkconheo.com"
+        },
+        "admin": {
+            "id": "56d90765-c25f-492b-9db4-3bd877105764",
+            "fullName": "Danh",
+            "picture": "https://linkconheo.com"
+        },
         "totalCashIn": 0,
         "totalCashOut": 0,
         "totalRemain": 0,
-        "created_at": "2020-07-22T06:43:38.793Z",
-        "updated_at": "2020-07-22T06:43:38.793Z",
-        "id": "93a99df3-cf5d-4990-8b26-6c610a1a3675"
+        "created_at": "2020-07-22T08:37:30.535Z",
+        "updated_at": "2020-07-22T08:37:30.535Z",
+        "id": "2956ec97-d34d-455d-89a9-cbd513c59d7e"
     }
 }
 ```
@@ -187,93 +199,60 @@ https://moneyxiaolin.herokuapp.com/notes/add
 ```json
 {
     "note": {
-        "status": "COMPLETED",
+        "id": "2956ec97-d34d-455d-89a9-cbd513c59d7e",
+        "created_at": "2020-07-22T08:37:30.535Z",
+        "status": "OPENING",
+        "name": "Bia om",
+        "totalCashOut": 0,
+        "description": " Om cc ",
         "totalCashIn": 0,
-        "totalCashOut": 600000,
-        "totalRemain": 0,
-        "_id": "5e9f25d89e243f62d7c0f9d8",
-        "name": "Farmi team",
-        "description": " ae cc ",
         "createdBy": {
-            "_id": "5e9efe1cbc61981543cee369",
-            "fullName": "Lnd",
-            "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
+            "id": "56d90765-c25f-492b-9db4-3bd877105764",
+            "picture": "https://linkconheo.com",
+            "fullName": "Danh"
         },
+        "totalRemain": 0,
+        "members": [
+            {
+                "userPaidAmount": 0,
+                "created_at": "2020-07-22T08:37:30.877Z",
+                "userPaymentAmount": 0,
+                "noteId": "2956ec97-d34d-455d-89a9-cbd513c59d7e",
+                "userRemainAmount": 0,
+                "user": {
+                    "fullName": "Danh",
+                    "id": "56d90765-c25f-492b-9db4-3bd877105764",
+                    "picture": "https://linkconheo.com"
+                },
+                "isLeft": false,
+                "updated_at": "2020-07-22T08:37:30.877Z",
+                "deleted": false,
+                "id": "b97f357c-da0d-4730-bc8b-54aa23066f35"
+            },
+            {
+                "userPaymentAmount": 0,
+                "noteId": "2956ec97-d34d-455d-89a9-cbd513c59d7e",
+                "userRemainAmount": 0,
+                "user": {
+                    "id": "8ec65b9c-8094-47f1-bcb3-62597d338a82",
+                    "picture": "",
+                    "fullName": "Ahihi3"
+                },
+                "isLeft": false,
+                "updated_at": "2020-07-22T08:37:30.755Z",
+                "deleted": false,
+                "id": "bdb9e022-7686-44fd-bd7f-08cf9c3f235d",
+                "userPaidAmount": 0,
+                "created_at": "2020-07-22T08:37:30.755Z"
+            }
+        ],
         "admin": {
-            "_id": "5e9efe1cbc61981543cee369",
-            "fullName": "Lnd",
-            "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
+            "id": "56d90765-c25f-492b-9db4-3bd877105764",
+            "picture": "https://linkconheo.com",
+            "fullName": "Danh"
         },
-        "created_at": "2020-04-21T16:56:56.847Z",
-        "updated_at": "2020-04-23T07:32:27.379Z"
-    },
-    "members": [
-        {
-            "isLeft": false,
-            "userRemainAmount": 400000,
-            "userPaymentAmount": 200000,
-            "userPaidAmount": 600000,
-            "deleted": false,
-            "_id": "5e9f25d89e243f62d7c0f9dc",
-            "note": "5e9f25d89e243f62d7c0f9d8",
-            "user": {
-                "_id": "5e9efe1cbc61981543cee369",
-                "fullName": "Lnd",
-                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
-            },
-            "created_at": "2020-04-21T16:56:56.872Z",
-            "updated_at": "2020-04-23T07:32:27.403Z",
-            "__v": 0
-        },
-        {
-            "isLeft": false,
-            "userRemainAmount": -200000,
-            "userPaymentAmount": 200000,
-            "userPaidAmount": 0,
-            "deleted": false,
-            "_id": "5e9f25d89e243f62d7c0f9dd",
-            "note": "5e9f25d89e243f62d7c0f9d8",
-            "user": {
-                "_id": "5e9efe05bc61981543cee365",
-                "fullName": "danh 1"
-            },
-            "created_at": "2020-04-21T16:56:56.872Z",
-            "updated_at": "2020-04-23T07:32:27.408Z",
-            "__v": 0
-        },
-        {
-            "isLeft": false,
-            "userRemainAmount": -200000,
-            "userPaymentAmount": 200000,
-            "userPaidAmount": 0,
-            "deleted": false,
-            "_id": "5e9f25d89e243f62d7c0f9de",
-            "note": "5e9f25d89e243f62d7c0f9d8",
-            "user": {
-                "_id": "5e9efdffbc61981543cee363",
-                "fullName": "danh 2"
-            },
-            "created_at": "2020-04-21T16:56:56.872Z",
-            "updated_at": "2020-04-23T07:32:27.411Z",
-            "__v": 0
-        },
-        {
-            "isLeft": false,
-            "userRemainAmount": 0,
-            "userPaymentAmount": 0,
-            "userPaidAmount": 0,
-            "deleted": false,
-            "_id": "5e9f2ec28bfcaa6d1355df4e",
-            "note": "5e9f25d89e243f62d7c0f9d8",
-            "user": {
-                "_id": "5e9efe0fbc61981543cee367",
-                "fullName": "danh 3"
-            },
-            "created_at": "2020-04-21T17:34:58.292Z",
-            "updated_at": "2020-04-21T17:34:58.292Z",
-            "__v": 0
-        }
-    ]
+        "updated_at": "2020-07-22T08:37:30.535Z"
+    }
 }
 ```
 # 3. Update Note
