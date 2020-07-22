@@ -14,27 +14,21 @@ https://moneyxiaolin.herokuapp.com/users/fb/verify_token
 - Response:
 ```json
 {
-   "user":{
-      "_id":"5e6e2205b51d5900043b05d1",
-      "type":"FACEBOOK",
-      "fullName":"Lnd",
-      "email":"",
-      "picture":"https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586867971&hash=AeQBScFHN23hqp2M",
-      "facebookId":"853979011682836",
-      "facebookLink":"",
-      "totalSpentAmount":0,
-      "totalLoanAmount":0,
-      "tokens":[
-         {
-            "_id":"5e6e2205b51d5900043b05d2",
-            "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9....."
-         }
-      ],
-      "created_at":"2020-03-15T12:39:33.549Z",
-      "updated_at":"2020-03-15T12:39:33.792Z",
-      "__v":1
-   },
-   "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9....."
+    "user": {
+        "type": "FACEBOOK",
+        "fullName": "Lnd",
+        "email": "tkdanh3@gmail.com",
+        "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1597980694&hash=AeQ4r_eho94DfsiU",
+        "facebookId": "853979011682836",
+        "facebookLink": "https://www.facebook.com/app_scoped_user_id/YXNpZADpBWEh3bTdxaFdRWGF1RklIWndQWks5ZAUJDMTFQcmJMVEdSRVNDTEc0VDFJNThodXJFNXdYZAEhkLU5rYmU1dDBxb2RlLW9Qa3N5R3g3UlZA2cEFtYVNmZAkloTV9OVEl2TElqSzdjTXl4ZAXlrQVpMdS05/",
+        "notes": [],
+        "contacts": [],
+        "created_at": "2020-07-22T03:31:34.937Z",
+        "updated_at": "2020-07-22T03:31:34.937Z",
+        "deleted": false,
+        "id": "ad69e709-6fc1-4efa-a672-9e496c7ae1a3"
+    },
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFkNjllNzA5LTZmY..."
 }
 ```
 
@@ -57,23 +51,16 @@ https://moneyxiaolin.herokuapp.com/users/gg/verify_token
 ```json
 {
     "user": {
-        "_id": "5e6e2577b51d5900043b05d3",
+        "id": "5e6e2577b51d5900043b05d3",
         "type": "GOOGLE",
         "fullName": "T. K.D",
         "email": "tkdanhpro@gmail.com",
         "googleId": "102806153551173991098",
         "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c",
-        "totalSpentAmount": 0,
-        "totalLoanAmount": 0,
-        "tokens": [
-            {
-                "_id": "5e6e2578b51d5900043b05d4",
-                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
-            }
-        ],
+        "notes": [],
+        "contacts": [],
         "created_at": "2020-03-15T12:54:15.796Z",
-        "updated_at": "2020-03-15T12:54:16.033Z",
-        "__v": 1
+        "updated_at": "2020-03-15T12:54:16.033Z"
     },
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
 }
@@ -122,8 +109,6 @@ https://moneyxiaolin.herokuapp.com/users/signUp
         "fullName": "Ahihi1",
         "email": "tkdanh1@gmail.com",
         "type": "NORMAL",
-        "totalSpentAmount": 0,
-        "totalLoanAmount": 0,
         "notes": [],
         "contacts": [],
         "created_at": "2020-07-22T03:29:15.967Z",
@@ -155,24 +140,19 @@ https://moneyxiaolin.herokuapp.com/users/signIn
 - Reponse:
 ```json
 {
-    
-    "newUser": {
-        "_id": "5e6e29d7b205fa1ae46f09f0",
-        "username": "ahihi01",
-        "fullName": "Tien",
-        "passwordHash": "$2a$08$SmhBtll4Y37bByaKc3Js4uq.3p1PNN.eRqT38sDmlVQe7rve1r9H6",
+    "user": {
+        "username": "tkdanh1",
+        "contacts": [],
+        "fullName": "Ahihi1",
+        "updated_at": "2020-07-22T03:29:15.967Z",
+        "id": "b061f293-a435-413b-bcc5-54192e01e5f1",
+        "created_at": "2020-07-22T03:29:15.967Z",
+        "email": "tkdanh1@gmail.com",
         "type": "NORMAL",
-        "tokens": [
-            {
-                "_id": "5e6e29d8b205fa1ae46f09f1",
-                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
-            }
-        ],
-        "created_at": "2020-03-15T13:12:55.990Z",
-        "updated_at": "2020-03-15T13:12:56.026Z",
-        "__v": 1
+        "notes": [],
+        "deleted": false
     },
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImIwNjFmMjkzLWE0MzUtN..."
 }
 ```
 
@@ -202,22 +182,17 @@ https://moneyxiaolin.herokuapp.com/users/apple/verify
 {
     "user": {
         "notes": [],
-        "_id": "5ebcc2e355f6ae4ac1d9342a",
+        "id": "5ebcc2e355f6ae4ac1d9342a",
         "type": "APPLE",
         "appleId": "apple_5eb7bc6908391615c54d636e",
         "fullName": "danh le",
         "email": "danhln@apple.com",
-        "tokens": [
-            
-            {
-                "_id": "5ebcc4908568a468bec8075f",
-                "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVlYmNjMmUzNTVmNmFlNGFjMWQ5MzQyYSIsImlhdCI6MTU4OTQyOTM5Mn0.Wie0uMGDfBz80pYE-xsyfGbYeYyL4V3l3m9k6xOSYmY"
-            }
-        ],
-        "friends": [],
+        "notes": [],
+        "contacts": [],
         "created_at": "2020-05-14T04:02:43.802Z",
         "updated_at": "2020-05-14T04:09:52.228Z",
-        "__v": 5
+        "deleted": false
+
     },
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVlYmNjMmUzNTVmNmFlNGFjMWQ5MzQyYSIsImlhdCI6MTU4OTQyOTM5Mn0.Wie0uMGDfBz80pYE-xsyfGbYeYyL4V3l3m9k6xOSYmY"
 }
