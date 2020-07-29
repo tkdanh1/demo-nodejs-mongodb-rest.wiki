@@ -15,20 +15,23 @@ https://moneyxiaolin.herokuapp.com/users/fb/verify_token
 ```json
 {
     "user": {
+        "settings": {},
+        "notes": [],
+        "_id": "5f20ecbab978cc4f588816da",
         "type": "FACEBOOK",
         "fullName": "Lnd",
         "email": "tkdanh3@gmail.com",
-        "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1597980694&hash=AeQ4r_eho94DfsiU",
+        "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1598585273&hash=AeTDPBRbT4ekjcoE",
         "facebookId": "853979011682836",
-        "facebookLink": "https://www.facebook.com/app_scoped_user_id/YXNpZADpBWEh3bTdxaFdRWGF1RklIWndQWks5ZAUJDMTFQcmJMVEdSRVNDTEc0VDFJNThodXJFNXdYZAEhkLU5rYmU1dDBxb2RlLW9Qa3N5R3g3UlZA2cEFtYVNmZAkloTV9OVEl2TElqSzdjTXl4ZAXlrQVpMdS05/",
-        "notes": [],
-        "contacts": [],
-        "created_at": "2020-07-22T03:31:34.937Z",
-        "updated_at": "2020-07-22T03:31:34.937Z",
-        "deleted": false,
-        "id": "ad69e709-6fc1-4efa-a672-9e496c7ae1a3"
+        "facebookLink": "https://www.facebook.com/app_scoped_user_id/YXNpZADpBWEVuaktocTFQeGh4M3c5dFVTdzdneV9yMkdBb1VmTVNUdkkxVFQzWGxRMVhLZAVlMcXhhVXd4cDcySHN0cllucUVwWnd0eW0ySGtPMHZAhakY1SFZAVaTZAwUUhfVEY5M2xYVmQtVHVMQlVtV1RIOFVT/",
+        "totalSpentAmount": 0,
+        "totalLoanAmount": 0,
+        "friends": [],
+        "created_at": "2020-07-29T03:27:54.010Z",
+        "updated_at": "2020-07-29T03:27:54.010Z",
+        "__v": 0
     },
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFkNjllNzA5LTZmY..."
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVmMjBlY2JhYjk3OGNjNGY1ODg4MTZkYSIsImZhY2Vib29rSWQiOiI4NTM5NzkwMTE2ODI4MzYiLCJpYXQiOjE1OTU5OTMyNzR9.7ETRc8JYtGTYprDW_Io1NGZlra5ZBRWXYvWT9TjEqPE"
 }
 ```
 
@@ -51,18 +54,22 @@ https://moneyxiaolin.herokuapp.com/users/gg/verify_token
 ```json
 {
     "user": {
-        "id": "5e6e2577b51d5900043b05d3",
+        "settings": {},
+        "notes": [],
+        "_id": "5f20ebf22f9fd34e48bf0473",
         "type": "GOOGLE",
         "fullName": "T. K.D",
         "email": "tkdanhpro@gmail.com",
         "googleId": "102806153551173991098",
         "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c",
-        "notes": [],
-        "contacts": [],
-        "created_at": "2020-03-15T12:54:15.796Z",
-        "updated_at": "2020-03-15T12:54:16.033Z"
+        "totalSpentAmount": 0,
+        "totalLoanAmount": 0,
+        "friends": [],
+        "created_at": "2020-07-29T03:24:34.552Z",
+        "updated_at": "2020-07-29T03:24:34.552Z",
+        "__v": 0
     },
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...."
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVmMjBlYmYyMmY5ZmQzNGU0OGJmMDQ3MyIsImdvb2dsZUlkIjoiMTAyODA2MTUzNTUxMTczOTkxMDk4IiwiaWF0IjoxNTk1OTkzMDc0fQ.zWRlEmB36hSnj7CcQYy2DIA6AnIMc0D7Yhn40UpaKV0"
 }
 
 // user "token": ""  this is access token and store at client devices
