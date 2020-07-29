@@ -98,93 +98,47 @@ https://moneyxiaolin.herokuapp.com/notes/add
             "totalCashIn": 0,
             "totalCashOut": 0,
             "totalRemain": 0,
-            "_id": "5e79e248cbccda0004822303",
+            "_id": "5f20f73b26975a5d86854baf",
+            "name": "Bia om",
+            "description": " Om cc ",
             "members": [
                 {
                     "user": {
-                        "fullName": "Lnd",
-                        "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
+                        "_id": "5f20d193a08be230faeae74d",
+                        "fullName": "Ahihi3",
+                        "picture": ""
                     }
                 },
                 {
                     "user": {
+                        "_id": "5f20ebf22f9fd34e48bf0473",
                         "fullName": "T. K.D",
                         "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
                     }
                 },
                 {
                     "user": {
-                        "fullName": "X T2 Fate",
-                        "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
-                    }
-                },
-                {
-                    "user": {
-                        "fullName": "Văn Tiến Tú",
-                        "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=2792463980822072&height=50&width=50&ext=1586941541&hash=AeSUs6blF2l6dpei"
-                    }
-                },
-                {
-                    "user": {
-                        "username": "HungVP1",
-                        "fullName": "Vu Phi Hung"
-                    }
-                },
-                {
-                    "user": {
-                        "username": "ahihi01",
-                        "fullName": "Ahihi"
-                    }
-                },
-                {
-                    "user": {
-                        "username": "vantientu",
-                        "fullName": "Tu"
-                    }
-                },
-                {
-                    "user": {
-                        "username": "vantientu",
-                        "fullName": "Tu"
+                        "_id": "5f20e452475c3b3135fc2a93",
+                        "fullName": "Danh Danh Le",
+                        "picture": "https://linkconheo.com"
                     }
                 }
             ],
-            "name": "SO GI",
-            "created_at": "2020-03-24T10:34:48.086Z",
-            "updated_at": "2020-03-24T10:34:48.086Z",
-            "userRemainAmount": 400000
-        },
-        {
-            "status": "OPENING",
-            "totalCashIn": 0,
-            "totalCashOut": 1500000,
-            "totalRemain": 0,
-            "_id": "5e7cc2722f0fc8392051e757",
-            "name": "Team building",
-            "description": " Farmi building",
-            "members": [
-                {
-                    "user": {
-                        "fullName": "Lnd",
-                        "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1586884819&hash=AeS59M3DAi1wv9Sm"
-                    }
-                },
-                {
-                    "user": {
-                        "fullName": "X T2 Fate",
-                        "picture": "https://lh3.googleusercontent.com/a-/AOh14GjUBcp8DPOAWXRaBbTUcnATNTIt5viK7R-wT-XI=s96-c"
-                    }
-                },
-                {
-                    "user": {
-                        "fullName": "T. K.D",
-                        "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-                    }
-                }
-            ],
-            "created_at": "2020-03-26T14:55:46.904Z",
-            "updated_at": "2020-03-26T14:55:46.904Z",
-            "userRemainAmount": 400000
+            "createdBy": {
+                "_id": "5f20e452475c3b3135fc2a93",
+                "username": "tkdanh1",
+                "fullName": "Danh Danh Le",
+                "picture": "https://linkconheo.com"
+            },
+            "admin": {
+                "_id": "5f20e452475c3b3135fc2a93",
+                "username": "tkdanh1",
+                "fullName": "Danh Danh Le",
+                "picture": "https://linkconheo.com"
+            },
+            "created_at": "2020-07-29T04:12:43.915Z",
+            "updated_at": "2020-07-29T04:12:43.915Z",
+            "userRemainAmount": 0
         }
     ]
 }
