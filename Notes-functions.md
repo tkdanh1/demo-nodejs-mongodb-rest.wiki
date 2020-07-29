@@ -154,60 +154,81 @@ https://moneyxiaolin.herokuapp.com/notes/add
 ```json
 {
     "note": {
-        "id": "2956ec97-d34d-455d-89a9-cbd513c59d7e",
-        "created_at": "2020-07-22T08:37:30.535Z",
         "status": "OPENING",
-        "name": "Bia om",
-        "totalCashOut": 0,
-        "description": " Om cc ",
         "totalCashIn": 0,
-        "createdBy": {
-            "id": "56d90765-c25f-492b-9db4-3bd877105764",
-            "picture": "https://linkconheo.com",
-            "fullName": "Danh"
-        },
+        "totalCashOut": 0,
         "totalRemain": 0,
-        "members": [
-            {
-                "userPaidAmount": 0,
-                "created_at": "2020-07-22T08:37:30.877Z",
-                "userPaymentAmount": 0,
-                "noteId": "2956ec97-d34d-455d-89a9-cbd513c59d7e",
-                "userRemainAmount": 0,
-                "user": {
-                    "fullName": "Danh",
-                    "id": "56d90765-c25f-492b-9db4-3bd877105764",
-                    "picture": "https://linkconheo.com"
-                },
-                "isLeft": false,
-                "updated_at": "2020-07-22T08:37:30.877Z",
-                "deleted": false,
-                "id": "b97f357c-da0d-4730-bc8b-54aa23066f35"
-            },
-            {
-                "userPaymentAmount": 0,
-                "noteId": "2956ec97-d34d-455d-89a9-cbd513c59d7e",
-                "userRemainAmount": 0,
-                "user": {
-                    "id": "8ec65b9c-8094-47f1-bcb3-62597d338a82",
-                    "picture": "",
-                    "fullName": "Ahihi3"
-                },
-                "isLeft": false,
-                "updated_at": "2020-07-22T08:37:30.755Z",
-                "deleted": false,
-                "id": "bdb9e022-7686-44fd-bd7f-08cf9c3f235d",
-                "userPaidAmount": 0,
-                "created_at": "2020-07-22T08:37:30.755Z"
-            }
-        ],
-        "admin": {
-            "id": "56d90765-c25f-492b-9db4-3bd877105764",
-            "picture": "https://linkconheo.com",
-            "fullName": "Danh"
+        "_id": "5f20f73b26975a5d86854baf",
+        "name": "Bia om",
+        "description": " Om cc ",
+        "createdBy": {
+            "_id": "5f20e452475c3b3135fc2a93",
+            "username": "tkdanh1",
+            "fullName": "Danh Danh Le",
+            "picture": "https://linkconheo.com"
         },
-        "updated_at": "2020-07-22T08:37:30.535Z"
-    }
+        "admin": {
+            "_id": "5f20e452475c3b3135fc2a93",
+            "username": "tkdanh1",
+            "fullName": "Danh Danh Le",
+            "picture": "https://linkconheo.com"
+        },
+        "created_at": "2020-07-29T04:12:43.915Z",
+        "updated_at": "2020-07-29T04:12:43.915Z"
+    },
+    "members": [
+        {
+            "isLeft": false,
+            "userRemainAmount": 0,
+            "userPaymentAmount": 0,
+            "userPaidAmount": 0,
+            "deleted": false,
+            "_id": "5f20f73b26975a5d86854bb3",
+            "note": "5f20f73b26975a5d86854baf",
+            "user": {
+                "_id": "5f20d193a08be230faeae74d",
+                "fullName": "Ahihi3",
+                "picture": ""
+            },
+            "created_at": "2020-07-29T04:12:43.934Z",
+            "updated_at": "2020-07-29T04:12:43.934Z",
+            "__v": 0
+        },
+        {
+            "isLeft": false,
+            "userRemainAmount": 0,
+            "userPaymentAmount": 0,
+            "userPaidAmount": 0,
+            "deleted": false,
+            "_id": "5f20f73b26975a5d86854bb4",
+            "note": "5f20f73b26975a5d86854baf",
+            "user": {
+                "_id": "5f20ebf22f9fd34e48bf0473",
+                "fullName": "T. K.D",
+                "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+            },
+            "created_at": "2020-07-29T04:12:43.934Z",
+            "updated_at": "2020-07-29T04:12:43.934Z",
+            "__v": 0
+        },
+        {
+            "isLeft": false,
+            "userRemainAmount": 0,
+            "userPaymentAmount": 0,
+            "userPaidAmount": 0,
+            "deleted": false,
+            "_id": "5f20f73b26975a5d86854bb5",
+            "note": "5f20f73b26975a5d86854baf",
+            "user": {
+                "_id": "5f20e452475c3b3135fc2a93",
+                "fullName": "Danh Danh Le",
+                "picture": "https://linkconheo.com"
+            },
+            "created_at": "2020-07-29T04:12:43.935Z",
+            "updated_at": "2020-07-29T04:12:43.935Z",
+            "__v": 0
+        }
+    ]
 }
 ```
 # 3. Update Note
