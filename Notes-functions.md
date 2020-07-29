@@ -29,51 +29,52 @@ https://moneyxiaolin.herokuapp.com/notes/add
 ```json
 {
     "note": {
+        "status": "OPENING",
+        "totalCashIn": 0,
+        "totalCashOut": 0,
+        "totalRemain": 0,
+        "_id": "5f20f6737080315c53e33448",
         "name": "Bia om",
         "description": " Om cc ",
         "members": [
             {
+                "_id": "5f20f6737080315c53e33449",
                 "user": {
-                    "id": "8ec65b9c-8094-47f1-bcb3-62597d338a82",
+                    "_id": "5f20d193a08be230faeae74d",
                     "fullName": "Ahihi3",
                     "picture": ""
-                },
-                "id": "bdb9e022-7686-44fd-bd7f-08cf9c3f235d",
-                "isLeft": false,
-                "userRemainAmount": 0,
-                "userPaymentAmount": 0,
-                "userPaidAmount": 0
+                }
             },
             {
+                "_id": "5f20f6737080315c53e3344a",
                 "user": {
-                    "id": "56d90765-c25f-492b-9db4-3bd877105764",
-                    "fullName": "Danh",
+                    "_id": "5f20ebf22f9fd34e48bf0473",
+                    "fullName": "T. K.D",
+                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+                }
+            },
+            {
+                "_id": "5f20f6737080315c53e3344b",
+                "user": {
+                    "_id": "5f20e452475c3b3135fc2a93",
+                    "fullName": "Danh Danh Le",
                     "picture": "https://linkconheo.com"
-                },
-                "id": "b97f357c-da0d-4730-bc8b-54aa23066f35",
-                "isLeft": false,
-                "userRemainAmount": 0,
-                "userPaymentAmount": 0,
-                "userPaidAmount": 0
+                }
             }
         ],
-        "status": "OPENING",
         "createdBy": {
-            "id": "56d90765-c25f-492b-9db4-3bd877105764",
-            "fullName": "Danh",
+            "_id": "5f20e452475c3b3135fc2a93",
+            "fullName": "Danh Danh Le",
             "picture": "https://linkconheo.com"
         },
         "admin": {
-            "id": "56d90765-c25f-492b-9db4-3bd877105764",
-            "fullName": "Danh",
+            "_id": "5f20e452475c3b3135fc2a93",
+            "fullName": "Danh Danh Le",
             "picture": "https://linkconheo.com"
         },
-        "totalCashIn": 0,
-        "totalCashOut": 0,
-        "totalRemain": 0,
-        "created_at": "2020-07-22T08:37:30.535Z",
-        "updated_at": "2020-07-22T08:37:30.535Z",
-        "id": "2956ec97-d34d-455d-89a9-cbd513c59d7e"
+        "created_at": "2020-07-29T04:09:23.480Z",
+        "updated_at": "2020-07-29T04:09:23.480Z",
+        "__v": 0
     }
 }
 ```
