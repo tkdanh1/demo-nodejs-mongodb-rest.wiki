@@ -26,20 +26,23 @@ https://moneyxiaolin.herokuapp.com/users/update
 ```json
 {
     "user": {
-        "deleted": false,
+        "settings": {},
+        "notes": [],
+        "_id": "5f20e452475c3b3135fc2a93",
         "username": "tkdanh1",
-        "phoneNumber": "0963231125",
-        "contacts": [],
-        "gender": "MALE",
-        "picture": "https://linkconheo.com",
-        "fullName": "Danh",
-        "updated_at": "2020-07-22T03:45:41.165Z",
-        "id": "56d90765-c25f-492b-9db4-3bd877105764",
-        "created_at": "2020-07-22T03:40:37.014Z",
-        "birthday": "1994/06/06",
-        "email": "tdanh1@gmail.com",
+        "fullName": "Danh Danh Le",
+        "email": "tkdanh1@gmail.com",
         "type": "NORMAL",
-        "notes": []
+        "picture": "https://linkconheo.com",
+        "totalSpentAmount": 0,
+        "totalLoanAmount": 0,
+        "friends": [],
+        "created_at": "2020-07-29T02:52:02.720Z",
+        "updated_at": "2020-07-29T03:07:55.957Z",
+        "__v": 0,
+        "birthday": "1994-06-12T17:00:00.000Z",
+        "gender": "MALE",
+        "phoneNumber": "0963231125"
     }
 }
 ```
@@ -57,22 +60,23 @@ Money-Xiaolin-Auth:  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9....."
 - Response:
 ```json
 {
-    "user": {
-        "deleted": false,
-        "username": "tkdanh1",
-        "phoneNumber": "0963231125",
-        "contacts": [],
-        "gender": "MALE",
-        "picture": "https://linkconheo.com",
-        "fullName": "Danh",
-        "updated_at": "2020-07-22T03:58:49.401Z",
-        "id": "56d90765-c25f-492b-9db4-3bd877105764",
-        "created_at": "2020-07-22T03:40:37.014Z",
-        "birthday": "1994/06/06",
-        "email": "tdanh1@gmail.com",
-        "type": "NORMAL",
-        "notes": []
-    }
+    "settings": {},
+    "notes": [],
+    "_id": "5f20e452475c3b3135fc2a93",
+    "username": "tkdanh1",
+    "fullName": "Danh Danh Le",
+    "email": "tkdanh1@gmail.com",
+    "type": "NORMAL",
+    "picture": "https://linkconheo.com",
+    "totalSpentAmount": 0,
+    "totalLoanAmount": 0,
+    "friends": [],
+    "created_at": "2020-07-29T02:52:02.720Z",
+    "updated_at": "2020-07-29T03:09:45.871Z",
+    "__v": 0,
+    "birthday": "1994-06-12T17:00:00.000Z",
+    "gender": "MALE",
+    "phoneNumber": "0963231125"
 }
 
 ```
