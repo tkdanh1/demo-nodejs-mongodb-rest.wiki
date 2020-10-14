@@ -1,7 +1,7 @@
 
 # 1. Input email address to get new password
 
-* Path: https://moneyxiaolin.herokuapp.com/users/forgotPassword
+* Path: /users/forgotPassword
 * Method: POST
 * Data body: 
 ```json
