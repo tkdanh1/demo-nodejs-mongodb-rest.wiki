@@ -1,5 +1,5 @@
 1. - Path: 
-https://moneyxiaolin.herokuapp.com/users/changePassword
+/users/changePassword
 - Method: **PUT**
 - Header: 
 ```
