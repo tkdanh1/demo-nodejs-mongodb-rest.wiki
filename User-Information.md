@@ -1,7 +1,7 @@
 # 1. Edit user information
 
 - Path: 
-https://moneyxiaolin.herokuapp.com/users/update
+/users/update
 - Method: **PUT**
 - Header: 
 ```
@@ -49,7 +49,7 @@ https://moneyxiaolin.herokuapp.com/users/update
 
 # 2. Get user information
 - Path: 
-https://moneyxiaolin.herokuapp.com/users/me
+/users/me
 - Method : **GET**
 - Header: 
 ```
