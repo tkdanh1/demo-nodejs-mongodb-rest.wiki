@@ -1,6 +1,6 @@
 # 1. Login with facebook:
 - Path: 
-https://moneyxiaolin.herokuapp.com/users/fb/verify_token
+/users/fb/verify_token
 - Method : POST
 - Header: 
   Content-type: application/json
@@ -23,7 +23,7 @@ https://moneyxiaolin.herokuapp.com/users/fb/verify_token
         "email": "tkdanh3@gmail.com",
         "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1598585273&hash=AeTDPBRbT4ekjcoE",
         "facebookId": "853979011682836",
-        "facebookLink": "https://www.facebook.com/app_scoped_user_id/YXNpZADpBWEVuaktocTFQeGh4M3c5dFVTdzdneV9yMkdBb1VmTVNUdkkxVFQzWGxRMVhLZAVlMcXhhVXd4cDcySHN0cllucUVwWnd0eW0ySGtPMHZAhakY1SFZAVaTZAwUUhfVEY5M2xYVmQtVHVMQlVtV1RIOFVT/",
+        "facebookLink": "https://www.facebook.com/app_scoped_user_id/YXNpZADpBWEVuaktocTFQ/",
         "totalSpentAmount": 0,
         "totalLoanAmount": 0,
         "friends": [],
@@ -31,7 +31,7 @@ https://moneyxiaolin.herokuapp.com/users/fb/verify_token
         "updated_at": "2020-07-29T03:27:54.010Z",
         "__v": 0
     },
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVmMjBlY2JhYjk3OGNjNGY1ODg4MTZkYSIsImZhY2Vib29rSWQiOiI4NTM5NzkwMTE2ODI4MzYiLCJpYXQiOjE1OTU5OTMyNzR9.7ETRc8JYtGTYprDW_Io1NGZlra5ZBRWXYvWT9TjEqPE"
+    "token": "eyJhbGciOiJIUzI1NiI"
 }
 ```
 
@@ -40,7 +40,7 @@ https://moneyxiaolin.herokuapp.com/users/fb/verify_token
 
 # 2. Login with Google account
 - Path: 
-https://moneyxiaolin.herokuapp.com/users/gg/verify_token
+/users/gg/verify_token
 - Method : POST
 - Header: 
   Content-type: application/json
@@ -69,7 +69,7 @@ https://moneyxiaolin.herokuapp.com/users/gg/verify_token
         "updated_at": "2020-07-29T03:24:34.552Z",
         "__v": 0
     },
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVmMjBlYmYyMmY5ZmQzNGU0OGJmMDQ3MyIsImdvb2dsZUlkIjoiMTAyODA2MTUzNTUxMTczOTkxMDk4IiwiaWF0IjoxNTk1OTkzMDc0fQ.zWRlEmB36hSnj7CcQYy2DIA6AnIMc0D7Yhn40UpaKV0"
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVmMjBlYmY"
 }
 
 // user "token": ""  this is access token and store at client devices
@@ -89,8 +89,7 @@ va fullNameRegex = /^[a-zA-Z0-9]+$/
 3. fullName: must be  >=2 characters
 ```
 
-- Path: 
-https://moneyxiaolin.herokuapp.com/users/signUp
+- Path: /users/signUp
 - Method: POST
 
 - Header: 
@@ -129,7 +128,7 @@ https://moneyxiaolin.herokuapp.com/users/signUp
 
 # 4. Sign In with username password
 - Path: 
-https://moneyxiaolin.herokuapp.com/users/signIn
+/users/signIn
 - Method : POST
 - Header: 
   Content-type: application/json
@@ -165,7 +164,7 @@ https://moneyxiaolin.herokuapp.com/users/signIn
 
 # 5. Login with apple id:
 - Path: 
-https://moneyxiaolin.herokuapp.com/users/apple/verify
+/users/apple/verify
 - Method : POST
 - Header: 
   Content-type: application/json
@@ -201,6 +200,6 @@ https://moneyxiaolin.herokuapp.com/users/apple/verify
         "deleted": false
 
     },
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVlYmNjMmUzNTVmNmFlNGFjMWQ5MzQyYSIsImlhdCI6MTU4OTQyOTM5Mn0.Wie0uMGDfBz80pYE-xsyfGbYeYyL4V3l3m9k6xOSYmY"
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6I"
 }
 ```
