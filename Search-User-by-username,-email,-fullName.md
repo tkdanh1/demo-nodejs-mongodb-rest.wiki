@@ -1,4 +1,4 @@
-- Path: https://moneyxiaolin.herokuapp.com/users/search/this_is_keyword
+- Path: /users/search/this_is_keyword
 - Method: **GET**
 - Header: 
 
