@@ -2,7 +2,7 @@ There are 2 case when customer send a report:
 1. If customer does not log in: param email is empty, empty=""
 2. If customer logged in: use customer's email
 
-* Path: https://moneyxiaolin.herokuapp.com/supports/add
+* Path: /supports/add
 * Method: POST
 * Variables: 
 ```json
