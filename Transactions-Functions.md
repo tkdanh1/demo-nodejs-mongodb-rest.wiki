@@ -1,7 +1,7 @@
 # 1. Add transaction
 ## 1.1. Transaction OUT
 
-- Path: https://moneyxiaolin.herokuapp.com/trans/add
+- Path: /trans/add
 - Method : **POST**
 - Header: 
 * 1.  Content-type: application/json
@@ -101,7 +101,7 @@
 
 # 2. Get transaction
 ## 2.1. By transaction ID
-- Path: https://moneyxiaolin.herokuapp.com/trans/id/5e7ab3a349838a030a8750eb
+- Path: /trans/id/5e7ab3a349838a030a8750eb
 - Method : **GET**
 - Header: 
 * 1.  Content-type: application/json
@@ -201,7 +201,7 @@
 }
 ```
 ## 2.2. By Notes ID
-- Path: https://moneyxiaolin.herokuapp.com/trans/note/5e72503621a2400e94564d1e
+- Path: /trans/note/5e72503621a2400e94564d1e
 - Method : **GET**
 - Header: 
 * 1.  Content-type: application/json
@@ -310,7 +310,7 @@
 }
 ```
 # 3. Update transactions
-- Path: https://moneyxiaolin.herokuapp.com/trans/update
+- Path: /trans/update
 - Method : **PUT**
 - Header: 
 * 1.  Content-type: application/json
@@ -398,7 +398,7 @@ Data response
 }
 ```
 # 4. Delete transaction:
-- Path: https://moneyxiaolin.herokuapp.com/trans/delete/5e9f25f09e243f62d7c0f9df
+- Path: /trans/delete/5e9f25f09e243f62d7c0f9df
 - Request param: transId
 - Required Authentication token
 - Method: DELETE
