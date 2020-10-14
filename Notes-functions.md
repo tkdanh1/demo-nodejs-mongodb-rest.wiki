@@ -1,7 +1,7 @@
 # 1. Add new Note
 - Design:
 - Path: 
-https://moneyxiaolin.herokuapp.com/notes/add
+/notes/add
 - Method : **POST**
 - Header: 
 + **Content-type: application/json**
@@ -82,8 +82,8 @@ https://moneyxiaolin.herokuapp.com/notes/add
 
 ## 2.1. By user logging in
 
-- Design: https://zpl.io/agdR16N
-- Path: https://moneyxiaolin.herokuapp.com/notes/me
+
+- Path: :/notes/me
 - Method : **GET**
 - Header: 
 + **Content-type: application/json**
@@ -144,8 +144,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
 }
 ```
 ## 2.2. By ID note
-- Design: https://zpl.io/bl00jL5
-- Path: https://moneyxiaolin.herokuapp.com/notes/id/5e76f370869afd24f4864528
+- Path: /notes/id/5e76f370869afd24f4864528
 - Method : **GET**
 - Header: 
 + **Content-type: application/json**
@@ -232,7 +231,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
 }
 ```
 # 3. Update Note
-- Path: https://moneyxiaolin.herokuapp.com/notes/update
+- Path: /notes/update
 - Method : **PUT**
 - Header: 
 + **Content-type: application/json**
@@ -329,7 +328,7 @@ https://moneyxiaolin.herokuapp.com/notes/add
 ```
 # 4. Change Note's status: COMPLETED/ CLOSED
 Example for Close note / Delete note
-- Path: https://moneyxiaolin.herokuapp.com/notes/changeStatus
+- Path: /notes/changeStatus
 - Method : **PUT**
 - Header: 
 + **Content-type: application/json**
@@ -351,7 +350,7 @@ id : note_id
 }
 ```
 # 5. Share Money and Complete Note
-* Path https://moneyxiaolin.herokuapp.com/notes/shareMoney/5e9f25d89e243f62d7c0f9d8 // this is noteId
+* Path /notes/shareMoney/5e9f25d89e243f62d7c0f9d8 // this is noteId
 * Request param: noteId (example: 5e9f25d89e243f62d7c0f9d8)
 * Method GET
 * Authentication required
@@ -442,7 +441,7 @@ id : note_id
 ```
 # 6. Change Note's Admin
 
-- Path: https://moneyxiaolin.herokuapp.com/notes/changeAdmin
+- Path: /notes/changeAdmin
 - Method : **PUT**
 - Header: 
 + **Content-type: application/json**
@@ -526,7 +525,7 @@ id : note_id
 
 # 7. User leave Note
 
-- Path: https://moneyxiaolin.herokuapp.com/notes/left
+- Path: /notes/left
 - Method : **PUT**
 - Header: 
 + **Content-type: application/json**
@@ -551,7 +550,7 @@ id : note_id
 
 # 8. Kick member Note's by Admin
 
-- Path: https://moneyxiaolin.herokuapp.com/notes/kick
+- Path: /notes/kick
 - Method : **PUT**
 - Header: 
 + **Content-type: application/json**
