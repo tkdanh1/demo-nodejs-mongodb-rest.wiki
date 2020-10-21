@@ -9,14 +9,13 @@
 
 - Body: type json
 + members: this is list of ids member in Note
++ members can be empty
 ```json
 {
     "data": {
     	"name": "Bia om",
     	"description": " Om cc ",
-    	"members": [
-    		{ "user": "5e6e2577b51d5900043b05d3" },
-    		{ "user": "5e6e63d5b0cf180004c05d32" },
+    	"members": [    		
     		{ "user": "5e6f25bdc7f09f00040e8558" }
     	],
     	"status": "OPENING"
@@ -33,47 +32,40 @@
         "totalCashIn": 0,
         "totalCashOut": 0,
         "totalRemain": 0,
-        "_id": "5f20f6737080315c53e33448",
+        "_id": "5f90411f2c9202468ba05f68",
         "name": "Bia om",
         "description": " Om cc ",
         "members": [
             {
-                "_id": "5f20f6737080315c53e33449",
+                "status": "PENDING",
+                "_id": "5f90411f2c9202468ba05f69",
                 "user": {
-                    "_id": "5f20d193a08be230faeae74d",
-                    "fullName": "Ahihi3",
-                    "picture": ""
+                    "_id": "5e9efe05bc61981543cee365",
+                    "fullName": "danh 1"
                 }
             },
             {
-                "_id": "5f20f6737080315c53e3344a",
+                "status": "PENDING",
+                "_id": "5f90411f2c9202468ba05f6a",
                 "user": {
-                    "_id": "5f20ebf22f9fd34e48bf0473",
-                    "fullName": "T. K.D",
-                    "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
-                }
-            },
-            {
-                "_id": "5f20f6737080315c53e3344b",
-                "user": {
-                    "_id": "5f20e452475c3b3135fc2a93",
-                    "fullName": "Danh Danh Le",
-                    "picture": "https://linkconheo.com"
+                    "_id": "5e9efe1cbc61981543cee369",
+                    "fullName": "Lnd",
+                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
                 }
             }
         ],
         "createdBy": {
-            "_id": "5f20e452475c3b3135fc2a93",
-            "fullName": "Danh Danh Le",
-            "picture": "https://linkconheo.com"
+            "_id": "5e9efe1cbc61981543cee369",
+            "fullName": "Lnd",
+            "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
         },
         "admin": {
-            "_id": "5f20e452475c3b3135fc2a93",
-            "fullName": "Danh Danh Le",
-            "picture": "https://linkconheo.com"
+            "_id": "5e9efe1cbc61981543cee369",
+            "fullName": "Lnd",
+            "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
         },
-        "created_at": "2020-07-29T04:09:23.480Z",
-        "updated_at": "2020-07-29T04:09:23.480Z",
+        "created_at": "2020-10-21T14:09:35.336Z",
+        "updated_at": "2020-10-21T14:09:35.336Z",
         "__v": 0
     }
 }
@@ -157,23 +149,21 @@
         "totalCashIn": 0,
         "totalCashOut": 0,
         "totalRemain": 0,
-        "_id": "5f20f73b26975a5d86854baf",
+        "_id": "5f90411f2c9202468ba05f68",
         "name": "Bia om",
         "description": " Om cc ",
         "createdBy": {
-            "_id": "5f20e452475c3b3135fc2a93",
-            "username": "tkdanh1",
-            "fullName": "Danh Danh Le",
-            "picture": "https://linkconheo.com"
+            "_id": "5e9efe1cbc61981543cee369",
+            "fullName": "Lnd",
+            "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
         },
         "admin": {
-            "_id": "5f20e452475c3b3135fc2a93",
-            "username": "tkdanh1",
-            "fullName": "Danh Danh Le",
-            "picture": "https://linkconheo.com"
+            "_id": "5e9efe1cbc61981543cee369",
+            "fullName": "Lnd",
+            "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
         },
-        "created_at": "2020-07-29T04:12:43.915Z",
-        "updated_at": "2020-07-29T04:12:43.915Z"
+        "created_at": "2020-10-21T14:09:35.336Z",
+        "updated_at": "2020-10-21T14:09:35.336Z"
     },
     "members": [
         {
@@ -182,15 +172,15 @@
             "userPaymentAmount": 0,
             "userPaidAmount": 0,
             "deleted": false,
-            "_id": "5f20f73b26975a5d86854bb3",
-            "note": "5f20f73b26975a5d86854baf",
+            "status": "PENDING",
+            "_id": "5f90411f2c9202468ba05f6b",
+            "note": "5f90411f2c9202468ba05f68",
             "user": {
-                "_id": "5f20d193a08be230faeae74d",
-                "fullName": "Ahihi3",
-                "picture": ""
+                "_id": "5e9efe05bc61981543cee365",
+                "fullName": "danh 1"
             },
-            "created_at": "2020-07-29T04:12:43.934Z",
-            "updated_at": "2020-07-29T04:12:43.934Z",
+            "created_at": "2020-10-21T14:09:35.353Z",
+            "updated_at": "2020-10-21T14:09:35.353Z",
             "__v": 0
         },
         {
@@ -199,32 +189,16 @@
             "userPaymentAmount": 0,
             "userPaidAmount": 0,
             "deleted": false,
-            "_id": "5f20f73b26975a5d86854bb4",
-            "note": "5f20f73b26975a5d86854baf",
+            "status": "PENDING",
+            "_id": "5f90411f2c9202468ba05f6d",
+            "note": "5f90411f2c9202468ba05f68",
             "user": {
-                "_id": "5f20ebf22f9fd34e48bf0473",
-                "fullName": "T. K.D",
-                "picture": "https://lh3.googleusercontent.com/a-/AOh14GgdiPx9qke2bjKZLPrB_iATwilG3KQ8zLT5xSgivw=s96-c"
+                "_id": "5e9efe1cbc61981543cee369",
+                "fullName": "Lnd",
+                "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
             },
-            "created_at": "2020-07-29T04:12:43.934Z",
-            "updated_at": "2020-07-29T04:12:43.934Z",
-            "__v": 0
-        },
-        {
-            "isLeft": false,
-            "userRemainAmount": 0,
-            "userPaymentAmount": 0,
-            "userPaidAmount": 0,
-            "deleted": false,
-            "_id": "5f20f73b26975a5d86854bb5",
-            "note": "5f20f73b26975a5d86854baf",
-            "user": {
-                "_id": "5f20e452475c3b3135fc2a93",
-                "fullName": "Danh Danh Le",
-                "picture": "https://linkconheo.com"
-            },
-            "created_at": "2020-07-29T04:12:43.935Z",
-            "updated_at": "2020-07-29T04:12:43.935Z",
+            "created_at": "2020-10-21T14:09:35.353Z",
+            "updated_at": "2020-10-21T14:09:35.353Z",
             "__v": 0
         }
     ]
