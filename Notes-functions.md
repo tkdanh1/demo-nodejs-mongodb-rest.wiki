@@ -253,49 +253,39 @@
     "note": {
         "status": "OPENING",
         "totalCashIn": 0,
-        "totalCashOut": 600000,
+        "totalCashOut": 0,
         "totalRemain": 0,
-        "_id": "5e9f25d89e243f62d7c0f9d8",
-        "name": "Farmi team",
-        "description": " ae cc ",
+        "_id": "5f90411f2c9202468ba05f68",
+        "name": "Anh em cay chuoi update",
+        "description": "Update, them thang ml Hung android",
         "members": [
             {
-                "isLeft": false,
-                "totalPayment": 0,
-                "totalRemain": 0,
-                "deleted": false,
-                "_id": "5e9f2ec28bfcaa6d1355df4f",
-                "user": "5e9efe1cbc61981543cee369"
+                "status": "PENDING",
+                "_id": "5f90411f2c9202468ba05f69",
+                "user": {
+                    "_id": "5e9efe05bc61981543cee365",
+                    "username": "tkdanh1",
+                    "fullName": "danh 1"
+                }
             },
             {
-                "isLeft": false,
-                "totalPayment": 0,
-                "totalRemain": 0,
-                "deleted": false,
-                "_id": "5e9f2ec28bfcaa6d1355df50",
-                "user": "5e9efe05bc61981543cee365"
-            },
-            {
-                "isLeft": true,
-                "totalPayment": 0,
-                "totalRemain": 0,
-                "deleted": false,
-                "_id": "5e9f2ec28bfcaa6d1355df51",
-                "user": "5e9efdffbc61981543cee363"
-            },
-            {
-                "isLeft": false,
-                "totalPayment": 0,
-                "totalRemain": 0,
-                "deleted": false,
-                "_id": "5e9f2ec28bfcaa6d1355df52",
-                "user": "5e9efe0fbc61981543cee367"
+                "status": "PENDING",
+                "_id": "5f90411f2c9202468ba05f6a",
+                "user": {
+                    "_id": "5e9efe1cbc61981543cee369",
+                    "fullName": "Lnd",
+                    "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
+                }
             }
         ],
         "createdBy": "5e9efe1cbc61981543cee369",
-        "admin": "5e9efe1cbc61981543cee369",
-        "created_at": "2020-04-21T16:56:56.847Z",
-        "updated_at": "2020-04-21T16:57:20.254Z",
+        "admin": {
+            "_id": "5e9efe1cbc61981543cee369",
+            "fullName": "Lnd",
+            "picture": "https://platform-lookaside.fbsbx.com/platform/profilepic/?asid=853979011682836&height=50&width=50&ext=1590070044&hash=AeSiuY1dk16F5bCY"
+        },
+        "created_at": "2020-10-21T14:09:35.336Z",
+        "updated_at": "2020-10-21T14:35:33.082Z",
         "__v": 0
     }
 }
