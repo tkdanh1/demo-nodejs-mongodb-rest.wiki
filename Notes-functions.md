@@ -77,6 +77,12 @@
 
 - Path: :/notes/me
 - Method : **GET**
+- Body:nếu là lấy tất cả thì ko cần truyền body, nếu muốn lọc theo status thì truyền body có dạng
+```json 
+{
+    "status":"OPENING"
+}
+```
 - Header: 
 + **Content-type: application/json**
 + **Money-Xiaolin-Auth: token_here....**
