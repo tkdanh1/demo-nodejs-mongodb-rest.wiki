@@ -82,6 +82,7 @@
 {
     "status":"OPENING"
 }
+status có 3 loại : OPENING, CLOSED, COMPLTED
 ```
 - Header: 
 + **Content-type: application/json**
