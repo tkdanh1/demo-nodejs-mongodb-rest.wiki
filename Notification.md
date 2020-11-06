@@ -1,3 +1,6 @@
+## notification có type là 1 Enum String, có các giá trị như sau:
+- "type": "INVITATION": cho noti liên quan đến lời mời vào sổ
+- "type": "GENERAL": cho các noti chung (hiện chưa có noti loại này, đây là default value)
 # 1.  Get by user
 - Path: /notifications/me
 - Method: GET
@@ -7,6 +10,7 @@
     "notifications": [
         {
             "status": "NEW",
+            "type": "INVITATION",
             "_id": "5f904f613bd85368cd34286d",
             "attachment": {
                 "status": "ACCEPTED",
@@ -21,6 +25,7 @@
         },
         {
             "status": "NEW",
+            "type": "INVITATION",
             "_id": "5f904f8d49fc3469308037de",
             "attachment": {
                 "status": "ACCEPTED",
@@ -52,6 +57,7 @@
 {
     "notification": {
         "status": "SEEN",
+        "type": "INVITATION",
         "deleted": false,
         "_id": "5f904f613bd85368cd34286d",
         "user": "5e9efe1cbc61981543cee369",
