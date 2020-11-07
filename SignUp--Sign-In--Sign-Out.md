@@ -1,3 +1,8 @@
+Flow chung:
+1. Đăng ký/ đăng nhập bằng username,facebook, apple id, google mail thành công thì sẽ return token và refresh token
+2. token sử dụng trong các truy vấn api. Refresh token được lưu lại ở local của app.
+3. nếu token hết hạn, api trả về mã lỗi 710 kèm message Expired token, phía client sẽ call api để get new token (xem bên dưới )
+4. nếu refresh token hết hạn thì phiên đăng nhập kết thúc, thực hiện lại viêc đăng nhập. 
 # 1. Login with facebook:
 - Path: 
 /users/fb/verify_token
@@ -31,7 +36,8 @@
         "updated_at": "2020-07-29T03:27:54.010Z",
         "__v": 0
     },
-    "token": "eyJhbGciOiJIUzI1NiI"
+    "token": "eyJhbGciOiJIUzI1NiI",
+    "refreshToken:"asdasdasd"
 }
 ```
 
@@ -69,7 +75,8 @@
         "updated_at": "2020-07-29T03:24:34.552Z",
         "__v": 0
     },
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVmMjBlYmY"
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjVmMjBlYmY",
+    "refreshToken": "asdasd"
 }
 
 // user "token": ""  this is access token and store at client devices
@@ -122,7 +129,8 @@ va fullNameRegex = /^[a-zA-Z0-9]+$/
         "deleted": false,
         "id": "b061f293-a435-413b-bcc5-54192e01e5f1"
     },
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImIwNjFmMjkzLWE0MzUtNDEzYi1iY2M1LTU0MTkyZTAxZ....Y"
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImIwNjFmMjkzLWE0MzUtNDEzYi1iY2M1LTU0MTkyZTAxZ....Y",
+    "refreshToken": "asdasd"
 }
 ```
 
@@ -158,7 +166,8 @@ va fullNameRegex = /^[a-zA-Z0-9]+$/
         "notes": [],
         "deleted": false
     },
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImIwNjFmMjkzLWE0MzUtN..."
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImIwNjFmMjkzLWE0MzUtN...",
+   "refreshToken":"asdasd"
 }
 ```
 
@@ -200,6 +209,7 @@ va fullNameRegex = /^[a-zA-Z0-9]+$/
         "deleted": false
 
     },
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6I"
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6I",
+    "refreshToken":"asdsad"
 }
 ```
