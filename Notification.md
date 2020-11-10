@@ -77,3 +77,25 @@
     }
 }
 ```
+
+# 3. Deleted by ID
+- Path: /notifications/id/this_is_notification_id
+- Method: DELETE
+
+- Response:
+```json
+{
+    "deleted": true
+}
+```
+
+# 4. Mark all read
+- Path: /notifications/mark-all-read
+- Method: PUT
+
+- Response:
+```json
+{
+    "updated": true
+}
+```
