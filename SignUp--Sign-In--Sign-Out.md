@@ -217,7 +217,7 @@ va fullNameRegex = /^[a-zA-Z0-9]+$/
 # 6. Get new token using refresh token:
 - Path: 
 /users/get-new-token
-- Method : GET
+- Method : PUT
 - Header: 
   Content-type: application/json
 - Body: type json
