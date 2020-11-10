@@ -213,3 +213,25 @@ va fullNameRegex = /^[a-zA-Z0-9]+$/
     "refreshToken":"asdsad"
 }
 ```
+
+# 6. Get new token using refresh token:
+- Path: 
+/users/get-new-token
+- Method : GET
+- Header: 
+  Content-type: application/json
+- Body: type json
+
+```json
+{
+	
+	"refreshToken" : "asdasdasd"
+}
+``
+- Data response
+```json
+{
+   
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6I"
+}
+```
